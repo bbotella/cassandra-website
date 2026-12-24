@@ -1,4 +1,8 @@
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Apache Cassandra">
+    <meta property="og:title" content="{{or page.attributes.ogtitle (detag (or page.title page.description))}}">
     {{#with page.description}}
+    <meta property="og:description" content="{{this}}">
     <meta name="description" content="{{this}}">
     {{/with}}
     {{#with page.keywords}}

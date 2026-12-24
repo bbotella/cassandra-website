@@ -1,60 +1,27 @@
-{{#if (eq page.layout 'default')}}
-    <script src="{{{uiRootPath}}}/js/site.js"></script>
-    {{#with page.attributes.content-scripts}}
-    {{{this}}}
-    {{/with}}
-    <script async src="{{{uiRootPath}}}/js/vendor/highlight.js"></script>
-    {{#if (eq page.layout 'tutorials')}}
-    <script async src="{{{uiRootPath}}}/js/vendor/mark.js"></script>
-    {{/if}}
-    {{#if (eq env.DOCSEARCH_ENGINE 'lunr')}}
-    <script src="{{uiRootPath}}/js/vendor/lunr.js"></script>
-    <script src="{{uiRootPath}}/js/vendor/search.js" id="search-script" data-base-path="{{or siteRootPath (or site.url siteRootUrl)}}" data-page-path="{{@root.page.url}}"></script>
-    <script async src="{{uiRootPath}}/../search-index.js"></script>
-    {{/if}}
+<script defer src="{{{uiRootPath}}}/js/site.js" id="site-script"></script>
+{{#if (eq env.DOCSEARCH_ENGINE 'lunr')}}
+<script defer src="{{{uiRootPath}}}/js/vendor/lunr.js"></script>
+<script defer src="{{{uiRootPath}}}/js/vendor/search.js" id="search-script" data-index="{{{siteRootPath}}}/search-index.js"></script>
 {{/if}}
-{{#with (resolvePage page.relativeSrcPath model=false)}}
+{{#if (eq page.layout 'default')}}
+  {{#with page.attributes.content-scripts}}{{{this}}}{{/with}}
+  <script defer src="{{{uiRootPath}}}/js/vendor/highlight.js"></script>
+{{/if}}
+{{#if page.relativeSrcPath}}
+  {{#with (resolvePage page.relativeSrcPath model=false)}}
     {{#unless (eq asciidoc.attributes.stem undefined)}}
-<script>
-window.MathJax = {
-  tex: {
-    inlineMath: [["\\(", "\\)"]],
-    displayMath: [["\\[", "\\]"]],
-    tags: "none",
-  },
-  options: { ignoreHtmlClass: "nostem|nolatexmath" },
-  startup: { typeset: true },
-}
-</script>
-<script async src="{{{@root.uiRootPath}}}/js/vendor/mathjax.js"></script>
+      <script>
+      window.MathJax = {
+        tex: {
+          inlineMath: [["\\(", "\\)"]],
+          displayMath: [["\\[", "\\]"]],
+          tags: "none",
+        },
+        options: { ignoreHtmlClass: "nostem|nolatexmath" },
+        startup: { typeset: true },
+      }
+      </script>
+      <script defer src="{{{@root.uiRootPath}}}/js/vendor/mathjax.js"></script>
     {{/unless}}
-{{/with}}
-<script>
-jQuery(function(){
-    var windowW = $(window).width();
-    $(document)
-    .on('click','.mobile-nav-icon',function(){
-        $('.main-nav').fadeIn();
-    })
-    .on('click','.main-nav',function(){
-        if(windowW <= 1000){
-            $(this).fadeOut();
-        }
-    })
-    .on('click','#version-toggle',function(){
-      $(this).toggleClass('active');
-      $(this).next().fadeToggle();
-    })
-    .on('click','#mobile-docs-nav-burger', function(){
-      $(this).toggleClass('active');
-      $('.docs-nav').toggleClass('active');
-    });
-    var url = window.location.pathname;
-    var isQuickstart = url.includes('quickstart.html');
-    if(isQuickstart){
-      var footerCTA = document.getElementById('footer-cta');
-      footerCTA.innerHTML = 'Get latest updates';
-      footerCTA.setAttribute('href', '/_/blog.html');
-    }
-});
-</script>
+  {{/with}}
+{{/if}}
