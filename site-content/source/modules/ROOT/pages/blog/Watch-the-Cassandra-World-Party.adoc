@@ -40,7 +40,7 @@ https://www.youtube.com/watch?v=FWIReotKZaw&list=PLqcm6qE9lgKIPuvU06QpbSCaA7SkXQ
 
 https://www.youtube.com/watch?v=c-WIkD9t2pk&list=PLqcm6qE9lgKIPuvU06QpbSCaA7SkXQQtK&index=5[Where's This Journey Taking Us, What's Next For Cassandra?^] - Mick Semb Wever
 
-video::c-WIkD9t2pk[youtube,640,360]
+https://www.youtube.com/watch?v=c-WIkD9t2pk[Watch the recording on YouTube]
 
 ==== Session 2:
 
@@ -52,7 +52,7 @@ https://www.youtube.com/watch?v=GXcvIuCMDvM&list=PLqcm6qE9lgKIPuvU06QpbSCaA7SkXQ
 
 https://www.youtube.com/watch?v=bZEkuSE5o24&list=PLqcm6qE9lgKIPuvU06QpbSCaA7SkXQQtK&index=9[What Is Netflix Waiting For In Apache Cassandra 4.X?^] - Vinay Chella
 
-video::bZEkuSE5o24[youtube,640,360]
+https://www.youtube.com/watch?v=bZEkuSE5o24[Watch the recording on YouTube]
 
 ==== Session 3:
 
@@ -66,7 +66,7 @@ https://www.youtube.com/watch?v=DC56dgXNAaw&list=PLqcm6qE9lgKIPuvU06QpbSCaA7SkXQ
 
 https://www.youtube.com/watch?v=wNsUXmu1Kpc&list=PLqcm6qE9lgKIPuvU06QpbSCaA7SkXQQtK&index=10[Cassandra In Online Education (Chinese)^] - Li Li 
 
-video::wNsUXmu1Kpc[youtube,640,360]
+https://www.youtube.com/watch?v=wNsUXmu1Kpc[Watch the recording on YouTube]
 
 === Thank you, sponsors!
 

@@ -39,22 +39,22 @@ Here are some talks from previous ApacheCon events. Take a look and get inspired
 
 *Subrata Ashe*, Senior Software Engineer @ Salesforce
 
-video::dW2aC7ulUjQ[youtube,640,360]
+https://www.youtube.com/watch?v=dW2aC7ulUjQ[Watch the recording on YouTube]
 
 ==== Cassandra Data Migration with Dual Write Proxy
 
 *German Eichberger*, Principal Software Engineer @ Microsoft
 
-video::fJIkV44p2Cs[youtube,640,360]
+https://www.youtube.com/watch?v=fJIkV44p2Cs[Watch the recording on YouTube]
 
 ==== How Netflix Provisions Optimal Cloud Deployments of Cassandra
 
 *Joey Lynch*, Senior Software Engineer @ Netflix
 
-video::2aBVKXi8LKk[youtube,640,360]
+https://www.youtube.com/watch?v=2aBVKXi8LKk[Watch the recording on YouTube]
 
 ==== Cassandra powered workflows to automate at scale
 
 *Maciej Swiderski*, Creator @ Automatiko
 
-video::lGrHVPniHyk[youtube,640,360]
+https://www.youtube.com/watch?v=lGrHVPniHyk[Watch the recording on YouTube]

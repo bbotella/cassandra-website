@@ -26,7 +26,7 @@ In this talk, Jonathan explores the transformative role of Large Language Models
 
 Presented by http://in/josh-mckenzie-59b38b14[Josh McKenzie^], Cassandra PMC Chair
 
-video::OkqyUdxQPBg[youtube,OkqyUdxQPBg,width=560,height=315]
+https://www.youtube.com/watch?v=OkqyUdxQPBg[Watch the recording on YouTube]
 
 ### Ways to Participate
 

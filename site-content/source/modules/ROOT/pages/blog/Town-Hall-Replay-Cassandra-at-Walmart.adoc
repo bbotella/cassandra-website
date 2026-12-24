@@ -16,7 +16,7 @@ Presented by https://www.linkedin.com/in/patrick-lee-7ba2b8b[Patrick Lee^], Prin
 
 A discussion on Walmart's successful use of Apache Cassandra to enhance data management, exploring the development of a streamlined managed offering and sharing insights from the recent upgrade to Cassandra 4. Watch to delve into Walmart's innovative use of Cassandra and its impact on data-driven operations.
 
-video::zIHkSLYVvMM[youtube,zIHkSLYVvMM,width=560,height=315]
+https://www.youtube.com/watch?v=zIHkSLYVvMM[Watch the recording on YouTube]
 
 ### Ways to Participate
 

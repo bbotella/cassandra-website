@@ -6,7 +6,7 @@
 :description: The Apache Cassandra Community
 :keywords: 
 
-image::https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-logo-horizontal-800.png[Google Summer of Code]
+https://developers.google.com/open-source/gsoc/resources/downloads/GSoC-logo-horizontal-800.png[Google Summer of Code logo]
 
 I have been involved with Apache Cassandra for the past eight years, and I’m very proud to mention that my open source journey started a little more than a decade ago during my participation at the Google Summer of Code (GSoC).
 

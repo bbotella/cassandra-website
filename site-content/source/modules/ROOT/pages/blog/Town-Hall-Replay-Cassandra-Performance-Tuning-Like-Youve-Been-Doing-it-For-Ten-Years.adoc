@@ -18,7 +18,7 @@ Database tuning can be intimidating if you donâ€™t know where to start, and itâ€
 
 Presented by Josh McKenzie, Cassandra PMC Chair
 
-video::f0F0dCThQ40[youtube,f0F0dCThQ40,width=560,height=315]
+https://www.youtube.com/watch?v=f0F0dCThQ40[Watch the recording on YouTube]
 
 ### Ways to Participate
 

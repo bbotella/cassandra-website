@@ -129,19 +129,19 @@ https://solutionsreview.com/data-integration/the-best-open-source-data-engineeri
 
 *Cedrick Lunven*, Developer Advocate @ DataStax
 
-video::ZYnWVOY6EWk[youtube,640,360]
+https://www.youtube.com/watch?v=ZYnWVOY6EWk[Watch the recording on YouTube]
 
 ==== Setup Apache Cassandra on Local | CQL basics | Backend Engineer
 
 *Anubhav Shrivastava*
 
-video::qXH9XKcsnmg[youtube,640,360]
+https://www.youtube.com/watch?v=qXH9XKcsnmg[Watch the recording on YouTube]
 
 ==== Apache Cassandra Lunch #114: Cassandra Virtual Tables
 
 *Dipan Shah*, Database Consultant @ Anant Corp
 
-video::ZbJrFy4TlNI[youtube,640,360]
+https://www.youtube.com/watch?v=ZbJrFy4TlNI[Watch the recording on YouTube]
 
 == On the Blog
 

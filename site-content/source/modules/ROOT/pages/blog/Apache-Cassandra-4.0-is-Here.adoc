@@ -23,4 +23,4 @@ Over the past six years, xref:blog/Testing-Apache-Cassandra-4.adoc[those tools w
 
 Cassandra is used as the database of record for some of the most critical applications running in the world today. From finance to healthcare and everything in between, the data that is stored in Cassandra has to have the highest guarantees of correctness and quality. Knowing this, the Project Management Committee (PMC) set an almost impossibly high bar of quality that no other database has been held to. The policy agreed upon was simply stated: https://cwiki.apache.org/confluence/display/CASSANDRA/4.0+Quality%3A+Components+and+Test+Plans["The overarching goal of the 4.0 release is that Cassandra 4.0 should be at a state where major users would run it in production when it is cut",window=_blank]. Consistent with that goal, Cassandra 4.0 is running in production today at Apple, DataStax, Instaclustr, Netflix, Orange, Pythian, Sky UK, and many more.
 
-video::kOf29M8qFts[youtube,kOf29M8qFts,width=560,height=315]
+https://www.youtube.com/watch?v=kOf29M8qFts[Watch the recording on YouTube]

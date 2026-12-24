@@ -26,7 +26,7 @@ We’re not starting from zero, as the creators of the five operators are active
 
 If you’re interested in catching up on what the SIG has been talking about, you can watch the YouTube videos of the sessions and read up on the working documents:
 
-video::ODz9eEdspXE[youtube,ODz9eEdspXE,width=640,height=480]
+https://www.youtube.com/watch?v=ODz9eEdspXE[Watch the recording on YouTube]
 
 As with any Kubernetes operator, the goal is to create a robot which takes the manual work of setting up complex configurations of containers in Kubernetes easier. An operator can also be seen as a translator between the logical concepts of the software and the concrete Kubernetes resources such as nodes, pods, services. Combined with controllers, operators can abstract out operations such that the human operators can focus on problems related to their industry or domain. As mentioned above, the different operator capability levels offer a roadmap to creating a robust operator for Cassandra users that is easy to use, set up, maintain and upgrade, and expand a cluster.
 

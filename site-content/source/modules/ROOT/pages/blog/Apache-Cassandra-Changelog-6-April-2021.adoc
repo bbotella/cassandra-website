@@ -47,7 +47,7 @@ The project is also looking at how to make the cass-operator multi-cluster by us
 
 https://k8ssandra.io/[K8ssandra,window=_blank] will be seeking to support Apache Cassandra 4.0 features, which involve some new configuration settings and require changes in the config builder. It will also be supporting JDK 11, the new garbage collectors, and the auditing features.
 
-image::http://img.youtube.com/vi/82o_tr9UPgQ/0.jpg[link="https://www.youtube.com/watch?v=82o_tr9UPgQ",window=_blank]
+https://www.youtube.com/watch?v=82o_tr9UPgQ[Watch the recording on YouTube]
 
 == User Space
 

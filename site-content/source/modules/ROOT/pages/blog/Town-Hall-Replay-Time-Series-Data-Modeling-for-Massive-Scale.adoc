@@ -20,7 +20,7 @@ Cassandra is known for its ability to horizontally scale as your data increases,
 
 Presented by http://in/josh-mckenzie-59b38b14[Josh McKenzie^], Cassandra PMC Chair
 
-video::keG_f8tDoVI[youtube,keG_f8tDoVI,width=560,height=315]
+https://www.youtube.com/watch?v=keG_f8tDoVI[Watch the recording on YouTube]
 
 ### Ways to Participate
 

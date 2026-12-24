@@ -16,7 +16,7 @@ _Presented by https://www.linkedin.com/in/liran-brimer[Liran Brimer^], Senior Te
 
 In this Town Hall, Liran presents the complex challenges monday.com faced when implementing its in-house data engine, mondayDB. Liran demonstrates how they shifted their entire data paradigm, the creative solutions the organization crafted in response, and the remarkable benefits monday.com has seen as a result. Watch the link to delve into the technical details of the architecture, including the use of columnar storage, lambda architecture, Apache Cassandra as the storage layer, and more.
 
-video::1DzQI22cJ9U[youtube,1DzQI22cJ9U,width=560,height=315]
+https://www.youtube.com/watch?v=1DzQI22cJ9U[Watch the recording on YouTube]
 
 ### Ways to Participate
 

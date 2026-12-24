@@ -14,7 +14,7 @@ _Meetings take place the last Tuesday of each month at 10:00 PT / 13:00 ET / 17:
 
 == Watch the Recording
 
-video::eKxj6s4vzmI[youtube,eKxj6s4vzmI,width=560,height=315]
+https://www.youtube.com/watch?v=eKxj6s4vzmI[Watch the recording on YouTube]
 
 To view previous meeting agenda and notes, visit the https://cwiki.apache.org/confluence/x/qo7JC[Apache Cassandra Wiki page^].  
 
