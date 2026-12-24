@@ -1,6 +1,26 @@
-<section class="wrap block">
-  {{> preview-link}}
-  <h1>Apache Cassandra<sup>®</sup></h1>
-  <p>Apache Cassandra® software is an open source NoSQL database that scales across datacenters.</p>
-  {{> home-actions}}
+<section class="atlas-intro">
+  <div class="wrap atlas-hero">
+    <div class="hero-copy">
+      {{> preview-link}}
+      <h1>One database.<br><em>Many regions.</em></h1>
+      <p>Apache Cassandra® software is an open source NoSQL database that keeps data close to your users by replicating it across datacenters.</p>
+      {{> home-actions}}
+    </div>
+    <img class="globe" width="710" height="580" src="{{{uiRootPath}}}/img/globe.svg" alt="" fetchpriority="high">
+  </div>
 </section>
+{{#if contentCatalog}}
+<div class="case-strip">
+  <div class="wrap">
+    <a class="case-label text-link" href="{{{siteRootPath}}}/_/case-studies.html">Case studies {{{icon 'arrow'}}}</a>
+    <ul>
+      {{> case-mark id="netflix" name="Netflix" file="netflix.png"}}
+      {{> case-mark id="uber" name="Uber" file="uber_black_text.jpg"}}
+      {{> case-mark id="spotify" name="Spotify" file="spotify_full.png"}}
+      {{> case-mark id="the-new-york-times" name="The New York Times" file="new_york_times.png"}}
+      {{> case-mark id="ebay" name="eBay" file="ebay_logo.png"}}
+      {{> case-mark id="ibm" name="IBM" file="ibm_black_text.svg"}}
+    </ul>
+  </div>
+</div>
+{{/if}}
