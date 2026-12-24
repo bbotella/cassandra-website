@@ -1,0 +1,3 @@
+# Ignore local preview artifacts left by earlier revisions.
+/node_modules/
+/build/
