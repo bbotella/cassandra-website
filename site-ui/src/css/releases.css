@@ -1,0 +1,174 @@
+/* Releases use the actual links and ids from download.adoc. */
+.release-row > .content {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.release-row .inline100,
+.release-row #drivers {
+  grid-column: 1 / -1;
+}
+
+.release {
+  padding: 24px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.release.inline100 {
+  background: var(--tint);
+  border-color: var(--accent);
+  padding: clamp(20px, 3vw, 35px);
+}
+
+.release h3 {
+  font-size: 20px;
+}
+
+.release > .content > .paragraph:nth-child(2) p {
+  font-weight: 600;
+  color: var(--ink);
+  font-size: 17px;
+}
+
+.core > .content > .paragraph:nth-child(2) p {
+  font-size: 22px;
+  letter-spacing: -0.03em;
+}
+
+.release.inline100 > .content > .paragraph:nth-child(2) p {
+  font-size: clamp(23px, 2.2vw, 32px);
+}
+
+.release.inline100 h3,
+.level {
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 620;
+  letter-spacing: 0.01em;
+}
+
+.release p,
+.verification p {
+  font-size: 15px;
+  line-height: 1.7;
+  margin: 4px 0;
+}
+
+.release .paragraph.btn a {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  margin-top: 16px;
+  text-decoration: none;
+  font-size: 15px;
+  padding: 9px 16px;
+  border-radius: 6px;
+  background: var(--tint-strong);
+  color: var(--accent);
+}
+
+.release.inline100 .paragraph.btn a {
+  background: var(--action);
+  color: var(--on-action);
+}
+
+.release .paragraph.btn a:hover {
+  background: var(--hover);
+  color: var(--on-action);
+}
+
+.release a {
+  font-size: 14px;
+}
+
+.artifacts {
+  margin-top: 20px;
+  display: grid;
+  align-content: center;
+  gap: 14px;
+}
+
+.archive,
+.archive span,
+.prose .archive > a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.archive {
+  justify-content: space-between;
+}
+
+.archive span {
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.archive span a {
+  font-size: 13px;
+  font-weight: 540;
+}
+
+.prose .archive > a {
+  width: 143px;
+  max-width: 100%;
+  padding: 10px 12px;
+  border-radius: 6px;
+  justify-content: center;
+  font-weight: 620;
+  gap: 7px;
+  color: var(--accent);
+  background: var(--tint-strong);
+  text-decoration: none;
+}
+
+.inline100 .archive > a {
+  color: var(--on-action);
+  background: var(--action);
+}
+
+.prose .archive > a:hover {
+  color: var(--on-action);
+  background: var(--hover);
+}
+
+@media (min-width: 1000px) {
+  .release.inline100 > .content {
+    display: grid;
+    grid-template-columns: 1fr minmax(332px, 48%);
+    column-gap: 22px;
+  }
+
+  .release.inline100 .artifacts {
+    grid-area: 1 / 2 / span 4;
+    margin-top: 0;
+  }
+}
+
+@media (min-width: 781px) and (max-width: 1160px) {
+  .release {
+    padding: 19px;
+  }
+
+  .release:not(.inline100) .archive {
+    display: grid;
+    gap: 5px;
+  }
+
+  .release:not(.inline100) .archive span {
+    margin-left: 3px;
+  }
+}
+
+.release-row #drivers,
+.verification {
+  margin: 24px 0 0;
+}
+
+.verification + h2 {
+  margin-top: 40px;
+}
