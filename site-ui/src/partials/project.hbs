@@ -1,0 +1,11 @@
+{{#> shell}}
+  <article class="doc">
+    {{> page-heading}}
+    <div class="wrap reading">
+      {{> toc}}
+      <div class="prose"{{#if contentId}} id="{{contentId}}"{{/if}}>
+        {{{page.contents}}}
+      </div>
+    </div>
+  </article>
+{{/shell}}

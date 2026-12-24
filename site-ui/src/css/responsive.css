@@ -1,0 +1,391 @@
+@media (max-width: 1220px) {
+  body {
+    --gutter: 5vw;
+  }
+
+  .open-search :is(span, kbd) {
+    display: none;
+  }
+
+  .open-search {
+    border: 0;
+    padding: 8px;
+    color: var(--ink);
+  }
+
+  .open-search .icon {
+    width: 21px;
+    height: 21px;
+  }
+
+  .actions {
+    gap: 14px;
+  }
+
+  #sections {
+    gap: 20px;
+  }
+
+  .bar {
+    font-size: 14px;
+  }
+
+  .talks li {
+    flex-basis: calc((100% - 48px) / 3);
+  }
+
+  .list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 1020px) {
+  .bar {
+    min-height: 73px;
+    gap: 15px;
+    flex-wrap: wrap;
+  }
+
+  .actions {
+    margin-left: auto;
+  }
+
+  .toggle {
+    display: grid;
+    place-items: center;
+    order: 4;
+    width: 40px;
+    height: 42px;
+    margin-right: -6px;
+  }
+
+  .toggle .icon {
+    width: 24px;
+    height: 24px;
+  }
+
+  #sections {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    order: 5;
+    width: 100%;
+    padding: 10px var(--gutter) 18px;
+    font-size: 16px;
+    background: var(--bg);
+  }
+
+  .toggle:not([hidden]) + #sections {
+    display: none;
+    position: absolute;
+    left: 0;
+    top: 100%;
+    box-shadow: var(--shadow);
+    max-height: calc(100vh - 75px);
+    overflow: auto;
+    border-block: 1px solid var(--line);
+  }
+
+  .toggle:not([hidden]) + #sections.open {
+    display: flex;
+  }
+
+  #sections > * + * {
+    border-top: 1px solid var(--line);
+  }
+
+  .nav-group summary {
+    justify-content: space-between;
+  }
+
+  #sections .flyout {
+    position: static;
+    box-shadow: none;
+    width: 100%;
+    background: var(--tint);
+    margin: 0 0 12px;
+  }
+
+  .hero-actions .button {
+    padding-inline: 16px;
+    min-height: 48px;
+    font-size: 15px;
+  }
+
+  .hero-actions {
+    gap: 10px;
+  }
+
+  .features,
+  .spotlight,
+  .guide-links {
+    gap: 24px;
+  }
+
+  .features > div > .paragraph > p {
+    min-height: 6.4em;
+  }
+
+  .community-intro {
+    grid-template-columns: 1fr 1fr;
+    gap: 6%;
+  }
+
+  .talks li {
+    flex-basis: calc((100% - 24px) / 2);
+  }
+
+  .foot-top {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .foot-top > div:first-child {
+    grid-column: 1 / -1;
+  }
+
+  .foot-top p {
+    margin-block: 10px;
+  }
+
+  .reading.with-nav {
+    grid-template-columns: 21% minmax(0, 1fr);
+    gap: 4%;
+  }
+}
+
+@media (max-width: 780px) {
+  body {
+    --gutter: max(20px, 5.5vw);
+  }
+
+  .hero-actions {
+    justify-content: center;
+    margin-top: 25px;
+  }
+
+  .features,
+  .spotlight,
+  .guide-links,
+  .community-intro,
+  .ecosystem,
+  .reading.with-nav {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .features > div > .paragraph > p {
+    min-height: 0;
+  }
+
+  .section-title {
+    margin-bottom: 28px;
+  }
+
+  .section-title:has(.text-link) {
+    align-items: start;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .community-intro .imageblock {
+    order: 2;
+  }
+
+  .ecosystem {
+    gap: 8px;
+  }
+
+  .reel {
+    padding-right: 0;
+  }
+
+  .reel .pager {
+    position: static;
+    margin-top: 22px;
+  }
+
+  .reading aside {
+    position: static;
+    max-height: none;
+    background: var(--tint);
+    padding: 0 16px;
+    border-radius: 7px;
+  }
+
+  .reading.with-nav {
+    padding-top: 24px;
+    gap: 24px;
+  }
+
+  .contents summary {
+    padding: 12px 0;
+  }
+
+  .feature-lead {
+    margin-top: -6px;
+    font-size: 16px;
+  }
+
+  .reading aside nav {
+    padding-bottom: 12px;
+  }
+
+  .reading aside a {
+    padding: 4px 0;
+    border-left: none;
+    color: var(--accent);
+  }
+
+  .prose {
+    font-size: 16px;
+  }
+
+  .prose .sect1:first-child {
+    margin-top: 0;
+  }
+
+  .list,
+  .release-row > .content {
+    grid-template-columns: 1fr;
+  }
+
+  .reading {
+    padding-block: 30px 60px;
+  }
+
+  .versions {
+    gap: 14px;
+    font-size: 14px;
+  }
+
+  .foot-top {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 26px 14px;
+  }
+}
+
+@media (max-width: 540px) {
+  .bar {
+    min-height: 66px;
+    gap: 6px;
+  }
+
+  .brand img {
+    width: clamp(115px, 33vw, 148px);
+  }
+
+  .download {
+    padding: 0 13px;
+    font-size: 13px;
+    min-height: 38px;
+  }
+
+  .actions {
+    gap: 8px;
+  }
+
+  .download .icon {
+    display: none;
+  }
+
+  .preview-link {
+    font-size: 13px;
+  }
+
+  .hero-actions .button {
+    padding-inline: 15px;
+    font-size: 14px;
+  }
+
+  .talks li {
+    flex-basis: 87%;
+  }
+
+  .talks h2 {
+    font-size: 24px;
+  }
+
+  .filter {
+    align-items: stretch;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .filter label {
+    min-width: 0;
+  }
+
+  .scopes {
+    padding-inline: 8px;
+    gap: 2px;
+  }
+
+  .scopes button {
+    padding-inline: 7px;
+    font-size: 12px;
+  }
+
+  .results a {
+    padding-inline: 8px;
+    font-size: 14px;
+  }
+
+  .results span {
+    font-size: 12px;
+  }
+
+  .release {
+    padding: 18px;
+  }
+
+  .archive {
+    gap: 7px;
+  }
+
+  .archive span {
+    gap: 12px;
+  }
+
+  .prose .archive > a {
+    width: 136px;
+  }
+
+  .artifacts {
+    gap: 19px;
+  }
+
+  .prose .compact pre {
+    padding: 45px 16px 16px;
+  }
+
+  .prose .compact .copy {
+    top: 8px;
+  }
+
+  .crumb {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+}
+
+@media (max-width: 375px) {
+  .hero-actions .button {
+    padding-inline: 10px;
+    font-size: 13px;
+  }
+
+  .download {
+    padding-inline: 9px;
+  }
+
+  .open-search {
+    padding-inline: 4px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+  }
+}
