@@ -1,5 +1,8 @@
-<nav class="nav docs-nav full-800">
-{{#if page.navigation}}
-{{> docs-nav-menu}}
-{{/if}}
-</nav>
+<aside class="book" aria-label="Documentation">
+  <details class="contents" open>
+    <summary>Browse documentation {{{icon 'expand'}}}</summary>
+    <nav aria-label="Documentation chapters">
+      {{> docs-nav-tree navigation=page.navigation}}
+    </nav>
+  </details>
+</aside>

@@ -1,0 +1,272 @@
+/* Documentation reader. Antora chapter groups and section anchors stay distinct. */
+.guide-bar {
+  background: var(--tint);
+  border-bottom: 1px solid var(--line);
+}
+
+.guide-bar .wrap,
+.guide-bar .wrap > a,
+.source-links,
+.source-links a,
+.guide-teasers {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.guide-bar .wrap {
+  min-height: 65px;
+  justify-content: space-between;
+  padding-block: 10px;
+  flex-wrap: wrap;
+}
+
+.guide-bar .wrap > a {
+  color: var(--accent);
+  font-weight: 580;
+  letter-spacing: -0.015em;
+}
+
+.guide-bar .versions {
+  margin: 0;
+  font-size: 14px;
+}
+
+.guide-teasers,
+.source-links {
+  flex-wrap: wrap;
+  gap: 14px 32px;
+}
+
+.manual {
+  display: grid;
+  grid-template-columns: minmax(200px, 20%) minmax(0, 1fr) 16%;
+  gap: clamp(30px, 3.6vw, 56px);
+  align-items: start;
+  padding: 48px 0 90px;
+}
+
+.book,
+.outline {
+  position: sticky;
+  top: 24px;
+  max-height: calc(100vh - 60px);
+  overflow: auto;
+  font-size: 14px;
+  scrollbar-width: thin;
+  overscroll-behavior: contain;
+}
+
+.manual :is(.book, .outline) a {
+  display: block;
+  padding: 8px 12px;
+  line-height: 1.45;
+  color: var(--body);
+  border-left: 2px solid var(--line);
+  text-wrap: pretty;
+}
+
+.manual :is(.book, .outline) a:focus-visible,
+.book summary:focus-visible {
+  outline-offset: -3px;
+}
+
+.book nav details {
+  border-top: 1px solid var(--line);
+}
+
+.book nav details[open] {
+  padding-bottom: 11px;
+}
+
+.book nav summary {
+  padding: 11px 6px 11px 0;
+  font-weight: 540;
+}
+
+.book .contents > summary {
+  padding-right: 6px;
+}
+
+.manual :is(.book, .outline) :is(a:hover, a[aria-current]) {
+  background: var(--tint);
+  color: var(--accent);
+  border-color: var(--accent);
+}
+
+.manual .prose {
+  width: 100%;
+  max-width: 76ch;
+  grid-area: 1 / 2;
+}
+
+.manual .prose h1 {
+  font-size: clamp(32px, 3.4vw, 50px);
+  color: var(--ink);
+  margin-bottom: 28px;
+}
+
+.manual .prose h2 {
+  font-size: clamp(24px, 2.2vw, 31px);
+}
+
+.manual .prose :is(dl, dd, dt) {
+  margin-inline: 0;
+}
+
+.manual .prose dt {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: var(--ink);
+}
+
+.manual .prose :is(.olist, .ulist) > .title,
+.manual .prose .sample-name {
+  font-weight: 600;
+  margin-bottom: 0.6em;
+}
+
+.manual .prose .sample-name {
+  color: var(--accent);
+  font-size: 14px;
+}
+
+.manual .prose pre a {
+  color: #78ebf8;
+}
+
+.manual .prose nav {
+  font-size: 0.92em;
+}
+
+.manual .prose :is(.exampleblock, .sidebarblock) {
+  padding: 1em;
+  background: var(--tint);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  margin-block: 1.4em;
+}
+
+.manual .prose .sectionbody > :last-child {
+  margin-bottom: 0;
+}
+
+.manual .outline {
+  grid-area: 1 / 3;
+}
+
+.manual .outline a {
+  font-size: 13px;
+  font-weight: 490;
+}
+
+.source-links {
+  border-top: 1px solid var(--line);
+  margin-top: 48px;
+  padding-top: 25px;
+  font-size: 14px;
+  justify-content: space-between;
+}
+
+.source-links a {
+  gap: 5px;
+}
+
+@media (max-width: 1190px) {
+  .manual {
+    grid-template-columns: 220px minmax(0, 1fr);
+  }
+
+  .manual .outline {
+    grid-area: 1 / 2;
+    background: var(--tint);
+    padding-inline: 16px;
+    border-radius: var(--radius);
+    position: static;
+  }
+
+  .manual.with-outline .prose {
+    grid-area: 2 / 2;
+  }
+
+  .manual.with-outline .book {
+    grid-row: 1 / 3;
+  }
+
+  .manual .outline .contents > summary {
+    padding-block: 12px;
+  }
+
+  .manual .outline nav {
+    max-height: 45vh;
+    overflow-y: auto;
+    margin-bottom: 12px;
+  }
+}
+
+@media (max-width: 780px) {
+  .manual {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+    padding-top: 24px;
+  }
+
+  .manual .outline,
+  .manual .prose,
+  .manual.with-outline .prose,
+  .manual.with-outline .book {
+    grid-area: auto;
+  }
+
+  .manual .outline {
+    margin-top: -18px;
+  }
+
+  .book {
+    position: static;
+    max-height: none;
+    overflow: visible;
+    background: var(--tint);
+    padding-inline: 16px;
+    border-radius: var(--radius);
+  }
+
+  .book nav {
+    max-height: 60vh;
+    overflow: auto;
+  }
+
+  .book .contents > summary {
+    padding-block: 13px;
+  }
+
+  .guide-bar .wrap {
+    padding-block: 16px;
+  }
+
+  .guide-bar .versions {
+    gap: 12px;
+  }
+}
+
+.original-index {
+  margin-top: 40px;
+}
+
+.original-index .prose {
+  margin: 20px 0;
+}
+
+.book nav details details {
+  margin-left: 12px;
+}
+
+.book nav .nav-label {
+  display: block;
+  padding-block: 10px;
+  font-weight: 600;
+}
+
+.manual .outline a.subsection {
+  padding-inline-start: 24px;
+}
