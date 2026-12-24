@@ -1,0 +1,20 @@
+{{#> shell}}
+  <article class="doc">
+    {{> page-heading}}
+    <div class="wrap reading">
+      <div class="prose">
+        {{{page.contents}}}
+        {{#each (site-map)}}
+          <details class="directory"{{#if @first}} open{{/if}}>
+            <summary>{{label}} <span>{{items.length}}</span> {{{icon 'expand'}}}</summary>
+            <ul>
+              {{#each items}}
+                <li><a href="{{relativize url}}">{{{title}}}</a></li>
+              {{/each}}
+            </ul>
+          </details>
+        {{/each}}
+      </div>
+    </div>
+  </article>
+{{/shell}}
