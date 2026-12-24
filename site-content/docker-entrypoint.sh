@@ -243,7 +243,9 @@ prepare_site_html_for_publication() {
     mv /tmp/tmp_sed ${content_file}
   done
 
-  content_files_to_change=($(grep -rl --include='*.html' 'href="//' content/))
+  # Relative UI links may leave nothing to normalize. Accept grep's no-match
+  # status (1) while allowing read errors to fail the build under set -e.
+  content_files_to_change=($(grep -rl --include='*.html' 'href="//' content/ || test "$?" -eq 1))
   log_message "INFO" "Removing empty domain names in ${#content_files_to_change[*]} files"
   for content_file in ${content_files_to_change[*]}
   do
