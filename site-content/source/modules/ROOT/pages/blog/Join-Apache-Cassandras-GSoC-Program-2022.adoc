@@ -14,7 +14,7 @@ GSoC is a Google-sponsored program that promotes open source development and ena
 
 The Apache Software Foundation (ASF) has been a https://community.apache.org/gsoc.html[GSoC Mentor Organization^] for the past 17 years and acts as an "umbrella" organization, which means that applicants can submit project proposals to any subproject within the ASF, including Apache Cassandra.
 
-=== Announcing GSoC Program Changes this Year
+== Announcing GSoC Program Changes this Year
 
 Previously, the program has only been open to post-secondary students, such as university students or recent graduates, but this year it will be open to *anyone 18 years and older* who is an *open source newcomer*.
 
@@ -22,7 +22,7 @@ GSoC has recognized that the program can benefit anyone at various stages of the
 
 You can find more details about the program on the official https://summerofcode.withgoogle.com/programs/2022[GSoC^] website, including information on stipends.
 
-=== Announcing Apache Cassandra GSoC Project Ideas
+== Announcing Apache Cassandra GSoC Project Ideas
 
 The following https://issues.apache.org/jira/browse/CASSANDRA-17381?jql=project%20%3D%20CASSANDRA%20AND%20labels%20in%20(gsoc2022%2C%20gsoc22)[project ideas] are available this year in Apache Cassandra for Google Summer of Code:
 
@@ -39,13 +39,13 @@ In this project the contributor will perform validation and make the necessary c
 
 You are welcome to propose other projects if they’re not on this list.
 
-=== How to get involved
+== How to get involved
 
 If you are interested in contributing to Apache Cassandra during GSoC, please join the *#cassandra-gsoc* room on https://infra.apache.org/slack.html[Slack^] and introduce yourself!
 
 Potential mentors will give you initial instructions on how to get started and suggest you some warm-up tasks.
 
-#### Getting Started With Apache Cassandra Development
+=== Getting Started With Apache Cassandra Development
 
 The best way to get started if you're new to Apache Cassandra is to get acquainted with the project's link:/doc/latest/index.html[documentation] and set up a local xref:development/ide.adoc[development environment].
 
@@ -53,7 +53,7 @@ Play around with a locally running instance via link:/doc/latest/cassandra/tools
 
 If you run into problems or roadblocks during this exercise, don't be shy to ask questions on *#cassandra-gsoc*.
 
-=== Google Summer of Code Tips
+== Google Summer of Code Tips
 
 There are many good resources on the web on preparing for GSoC, particularly the https://community.apache.org/gsoc.html[ASF GSoC Guide^] and the Python community notes on https://wiki.python.org/moin/SummerOfCode/Expectations[GSoC expectations^].
 

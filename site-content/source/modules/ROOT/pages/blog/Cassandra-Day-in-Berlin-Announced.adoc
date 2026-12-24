@@ -17,7 +17,7 @@ Cassandra Days focus on the open source Apache Cassandra project and the communi
 
 The Berlin event is an opportunity for Apache Cassandra users, enthusiasts, and community members to share their experiences working with Cassandra daily, hear talks and participate in workshops for NoSQL beginners & experts. 
 
-=== Event information
+== Event information
 
 *Location:* Unicorn Workspaces Brunnenviertel, Brunnenstraße 64, 13355 Berlin, Germany
 
@@ -27,7 +27,7 @@ The day will include an optional workshop from 9 am to 2 pm for anyone wanting t
 
 As well as talks for both beginners and experts from 3 pm, from the Apache Cassandra PMC Mick Semb Wever will present a talk on _The Future of Apache Cassandra_. The day will end with a chance to gather for a meetup with food & drink, quizzes, and, of course, prizes!
 
-=== Call for Papers {amp} More Details
+== Call for Papers {amp} More Details
 
 There’s still time to submit a talk, and the call for papers is open to everyone to participate. Share your Cassandra knowledge and https://dtsx.io/cdays-cfp[submit a paper today^].
 

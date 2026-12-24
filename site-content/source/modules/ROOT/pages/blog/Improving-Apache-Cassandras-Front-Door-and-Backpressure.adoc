@@ -8,7 +8,7 @@
 
 As part of https://issues.apache.org/jira/browse/CASSANDRA-15013[CASSANDRA-15013,window=_blank], we have improved Cassandra’s ability to handle high throughput workloads, while having enough safeguards in place to protect itself from potentially going out of memory. In order to better explain the change we have made, let us understand at a high level, on how an incoming request is processed by Cassandra before the fix, followed by what we changed, and the new relevant configuration knobs available.
 
-=== How inbound requests were handled before
+== How inbound requests were handled before
 Let us take the scenario of a client application sending requests to C* cluster. For the purpose of this blog, let us focus on one of the C* coordinator nodes.
 
 image::blog/blog-post-improving-resiliency/image1.png[improving resiliency 1]
@@ -35,7 +35,7 @@ image::blog/blog-post-improving-resiliency/image7.png[improving resiliency 7]
 
 image::blog/blog-post-improving-resiliency/image8.png[improving resiliency 8]
 
-==== Issue with this workflow
+=== Issue with this workflow
 Let us take a scenario where there is a spike in operations from the client. The eventloop threads are now enqueuing requests at a much higher rate than the rate at which the requests are being processed by the native transport thread pool. Eventually, the inbound queue reaches its limit and says it cannot store any more requests in the queue.
 
 image::blog/blog-post-improving-resiliency/image9.png[improving resiliency 9]
@@ -50,9 +50,9 @@ image::blog/blog-post-improving-resiliency/image11.png[improving resiliency 11]
 
 So far, we have built a fair understanding of how the front door of C* works with regard to handling client requests, and how blocked eventloop threads can affect Cassandra.
 
-=== What we changed
+== What we changed
 
-==== Backpressure
+=== Backpressure
 
 The essential root cause of the issue is that eventloop threads are getting blocked. Let us not block them by making the bounded inbound queue unbounded. If we are not careful here though, we could have an out of memory situation, this time because of the unbounded inbound queue. So we defined an overloaded state for the node based on the memory usage of the inbound queue.
 
@@ -68,7 +68,7 @@ native_transport_max_concurrent_requests_in_bytes_per_ip
 
 These thresholds can be further changed at runtime (https://issues.apache.org/jira/browse/CASSANDRA-15519[CASSANDRA-15519,window=_blank]).
 
-==== Configurable server response to the client as part of backpressure
+=== Configurable server response to the client as part of backpressure
 
 If C* happens to be in overloaded state (as defined by the thresholds mentioned above), C* can react in one of the following ways:
 
@@ -76,7 +76,7 @@ If C* happens to be in overloaded state (as defined by the thresholds mentioned 
 * Respond back to the client with Overloaded Exception (if client sets “THROW_ON_OVERLOAD” connection startup option to “true.”
 Let us look at the client request-response workflow again, in both these cases.
 
-==== THROW_ON_OVERLOAD = false (default)
+=== THROW_ON_OVERLOAD = false (default)
 If the inbound queue is full (i.e. the thresholds are met).
 
 image::blog/blog-post-improving-resiliency/image12.png[improving resiliency 12]
@@ -93,7 +93,7 @@ Once the Kernel Socket Inbound Buffer is full on the server side, things start g
 
 image::blog/blog-post-improving-resiliency/image15.png[improving resiliency 15]
 
-==== THROW_ON_OVERLOAD = true
+=== THROW_ON_OVERLOAD = true
 If the inbound queue is full (i.e. the thresholds are met), eventloop threads do not enqueue the request into the Inbound Queue. Instead, the eventloop thread creates an OverloadedException response message and enqueues it into the flusher queue, which will then be shipped back to the client.
 
 image::blog/blog-post-improving-resiliency/image16.png[improving resiliency 16]

@@ -22,4 +22,4 @@ enable_user_defined_functions_threads: false
 Set `enable_user_defined_functions_threads: true` (this is default)
 
 [start=2]
-2. We suggest 3.0 users should upgrade to 3.0.26; 3.11 users should upgrade to 3.11.12; and 4.0 users should upgrade to 4.0.3.
+. We suggest 3.0 users should upgrade to 3.0.26; 3.11 users should upgrade to 3.11.12; and 4.0 users should upgrade to 4.0.3.

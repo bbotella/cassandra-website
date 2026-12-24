@@ -24,7 +24,7 @@ As part of our overview of the CommitLog features, we will go through the follow
 *  Segment Recycling
 * CommitLog and Change-Data-Capture(CDC)
 
-=== Write Path Recap
+== Write Path Recap
 
 This section briefly summarizes the Cassandra write path to establish the role CommitLog plays in the database system.
 
@@ -32,7 +32,7 @@ When Cassandra accepts new write requests, it saves new mutations to an in-memor
 
 Once the database flushes a memtable to disk as an https://cassandra.apache.org/doc/latest/cassandra/architecture/storage_engine.html#sstables[SSTable], which is an immutable file for persisting data, it can eliminate the corresponding log entries. We are going to learn how this happens in the next section.
 
-=== CommitLog Lifecycle Explained
+== CommitLog Lifecycle Explained
 
 This section describes the CommitLog structure and how it knows what data to keep or remove.
 
@@ -69,7 +69,7 @@ image::blog/Memtables-and-CommitLog.png[Memtables and CommitLog]
 
 On memtable flush, Cassandra marks the corresponding CommitLog positions as clean. As soon as the entire segment is clean, the CommitLog deletes it. 
 
-=== Appending to the CommitLog
+== Appending to the CommitLog
 
 In the previous section, we learned that the CommitLog appends mutations from different tables to the same segment. The benefit of this approach is faster flush due to sequential write I/O. But doesn’t it create contention when concurrent requests write to the same segment? Let’s see now how Cassandra addresses this issue.
 
@@ -89,7 +89,7 @@ Decoupling of syncing to disk from acknowledging requests reduces an upper bound
 
 Alternative sync strategies are `batch` and `group`. The `batch` *strategy* is essentially a paranoid option that ensures that every successful write is persisted to disk. Rarely required, thorough evaluation is recommended before using the feature. With the `group` strategy, write requests will be delayed up to `commitlog_sync_group_window_in_ms` depending on how long ago the previous sync happened. This option allows balancing throughput and latency by changing the window size. A bigger window improves throughput at higher write concurrency while making latency worse as incoming write requests have to wait longer. See https://issues.apache.org/jira/browse/CASSANDRA-13530[CASSANDRA-13530^] for more details.
 
-=== CommitLog Segment Types
+== CommitLog Segment Types
 
 The previous section described _how_ CommitLog appends and flushes data. In this section, we will go through _what_ the CommitLog writes to disk, i.e., the structure of https://github.com/apache/cassandra/blob/cassandra-4.1/src/java/org/apache/cassandra/db/commitlog/CommitLogSegment.java#L60[CommitLog segments^].
 
@@ -116,7 +116,7 @@ Unlike compressed segments, encrypted segments write mutations in data blocks. T
 .*Figure 6*. _The layout of an encrypted segment. The total block length and length of encrypted compressed data are unencrypted. The length of unencrypted compressed data as well as the data itself are encrypted._
 image::blog/Encrypted-Segment-layout.png[Encrypted Segment layout]
 
-=== Segment Recycling
+== Segment Recycling
 
 At this point, we need to clarify the meaning of the term ‘segment recycling,’ which occurs in the Cassandra https://cassandra.apache.org/doc/latest/cassandra/architecture/storage_engine.html[documentation^] and the codebase. Segment recycling was introduced in Cassandra 1.1.0 and removed in 2.2.0.
 
@@ -124,7 +124,7 @@ Back in version 1.1.0 (https://issues.apache.org/jira/browse/CASSANDRA-3411[CASS
 
 Segment recycling was removed in Cassandra 2.2.0 (https://issues.apache.org/jira/browse/CASSANDRA-6809[CASSANDRA-6809^]). In practice, recycling didn’t demonstrate significant performance improvements (https://issues.apache.org/jira/browse/CASSANDRA-8771[CASSANDRA-8771^]) while complicating segment lifecycle and introducing non-trivial bugs (for example, https://issues.apache.org/jira/browse/CASSANDRA-8729[CASSANDRA-8729^]). Starting from 2.2.0, recycling a segment means closing the file and deleting it.
 
-=== Change-Data-Capture (CDC)
+== Change-Data-Capture (CDC)
 
 This section describes Change-Data-Capture in the context of the CommitLog and refers to the state of CDC as of C* 4.0 (https://issues.apache.org/jira/browse/CASSANDRA-12148[CASSANDRA-12148^]). For a complete CDC guide, please refer to the https://cassandra.apache.org/doc/latest/operating/cdc.html[documentation^]. https://en.wikipedia.org/wiki/Change_data_capture[Change-Data-Capture^] allows external consumers to consume new writes that happen on the cluster. CDC is configured per-table by setting `WITH cdc=true` in the `CREATE TABLE` or `ALTER TABLE` statements. 
 

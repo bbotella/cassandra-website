@@ -14,7 +14,7 @@ The one-day virtual, free-to-attend event united the global community, and we we
 
 We are particularly grateful to all our speakers and moderators (*Ben Bromhead*, *Chris Bradford*, *Ekaterina Dimitrova*, *Jeremy Hanna*, *Patrick Mcfadin* and *Erick Ramirez*), who steered the ship well, especially during the odd technical glitch. 
 
-=== Catchup on the Cassandra Talks
+== Catchup on the Cassandra Talks
 
 Don’t worry if you missed out, you can now watch all the 1-hour livestream recordings for each timezone session on the https://www.youtube.com/playlist?list=PLqcm6qE9lgKIPuvU06QpbSCaA7SkXQQtK[Planet Cassandra^] YouTube channel. 
 https://youtu.be/aK-H58ZXcuQ[Session 1*^]: July 20 1200 UTC
@@ -28,7 +28,7 @@ image::blog/CWP-stream1.png[Cassandra World Party stream]
 
 Alternatively, you can dive straight into the individual five-minute talks:
 
-==== Session 1:
+=== Session 1:
 
 https://www.youtube.com/watch?v=wJzHQxYQ0z8&list=PLqcm6qE9lgKIPuvU06QpbSCaA7SkXQQtK[Getting To Know (Apache) Cassandra^] - Sharan Foga
 
@@ -42,7 +42,7 @@ https://www.youtube.com/watch?v=c-WIkD9t2pk&list=PLqcm6qE9lgKIPuvU06QpbSCaA7SkXQ
 
 https://www.youtube.com/watch?v=c-WIkD9t2pk[Watch the recording on YouTube]
 
-==== Session 2:
+=== Session 2:
 
 https://www.youtube.com/watch?v=izDu5otmL04&list=PLqcm6qE9lgKIPuvU06QpbSCaA7SkXQQtK&index=6[Safe Os/System Upgrade By Rebooting^] - Serban Teodorescu
 
@@ -54,7 +54,7 @@ https://www.youtube.com/watch?v=bZEkuSE5o24&list=PLqcm6qE9lgKIPuvU06QpbSCaA7SkXQ
 
 https://www.youtube.com/watch?v=bZEkuSE5o24[Watch the recording on YouTube]
 
-==== Session 3:
+=== Session 3:
 
 https://www.youtube.com/watch?v=fZg0LtB5_Lc&list=PLqcm6qE9lgKIPuvU06QpbSCaA7SkXQQtK&index=11[Using SSTable Immutability For Incremental Backup^] - Manish Khandelwal
 
@@ -68,7 +68,7 @@ https://www.youtube.com/watch?v=wNsUXmu1Kpc&list=PLqcm6qE9lgKIPuvU06QpbSCaA7SkXQ
 
 https://www.youtube.com/watch?v=wNsUXmu1Kpc[Watch the recording on YouTube]
 
-=== Thank you, sponsors!
+== Thank you, sponsors!
 
 The 2022 Cassandra World Party was possible due to the commitment and support of our official sponsors. A huge thank you goes to https://axonops.com/[AxonOps^] and https://www.datastax.com/[DataStax^]! 
 
@@ -76,6 +76,6 @@ image:blog/CWP-sponsors/axonops.svg[link="https://axonops.com",window="_blank" a
 
 image:blog/CWP-sponsors/datastax.png[link="https://www.datastax.com/",window="_blank" alt=DataStax,width=300]
 
-=== Join us
+== Join us
 
 If our event has piqued your interest in contributing to the project, you can https://cassandra.apache.org/_/community.html[connect with the community in various ways here^]. Just remember to introduce yourself and say hello; we have mentors happy to help you get started.

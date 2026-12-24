@@ -12,7 +12,7 @@ It is no understatement to say that moving towards a single operator for the Apa
 
 For the next stage, the SIG is focused on increasing Cass Operator’s community adoption with the ultimate goal of bringing the project into the ASF.
 
-=== Why Cass-Operator?
+== Why Cass-Operator?
 
 Several features of the Cass-Operator project, open-sourced by DataStax, made it the prime candidate for the other projects to rally around. (You can read about the five major Kubernetes Operators for Cassandra in the last xref:blog/Cassandra-and-Kubernetes-SIG-Update-and-Survey.adoc[Cassandra SIG update].)
 
@@ -31,7 +31,7 @@ Cass-Operator has major features for datacenter provisioning and operations and 
 .An Apache Cassandra Cluster managed by Cass Operator in Kubernetes across different workers with StatefulSets managing the pods running Cassandra
 image::blog/apache-cassandra-cluster-on-kubernetes.png[Apache Cassandra Cluster on Kubernetes]
 
-=== Cass-Operator Differentiators
+== Cass-Operator Differentiators
 
 Cass-Operator has many general features that distinguish it even before it is merged with the powerful features that CassKop will supply:
 
@@ -52,7 +52,7 @@ Cass-Operator has many general features that distinguish it even before it is me
 * Well documented cloud storage classes, ingress solutions and reference Implementations with an example application using the Java driver.
 * Super-useful cluster-level stop / resume, which stops all running instances while keeping persistent storage. This feature allows for scaling compute down to zero, and bringing the cluster back up follows the expected Cassandra startup processes.
 
-=== CassKop operator features that are being merged
+== CassKop operator features that are being merged
 
 There are features in the CassKop operator, open-sourced by Orange Telecom, which are being merged/committed into the CassOperator project:
 

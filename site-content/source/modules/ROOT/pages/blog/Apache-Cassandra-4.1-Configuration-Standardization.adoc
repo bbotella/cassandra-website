@@ -37,17 +37,17 @@ permissions_update_interval: 0µs
 
 For a full list of affected parameters, mapping of old to new names and supported units and how things work in general, please refer to the link:/doc/4.1/cassandra/configuration/configuration.html[documentation^].
  
-=== Positive Side Effects
+== Positive Side Effects
 
 The execution of this work led to cleaning up some old bugs and tightening the configuration boundaries to prevent operators from making mistakes, such as inputting negative durations. There are new flags in regards to parameters’ overloading, and the documentation was updated.
 Having standard naming conventions and common agreement on the units will make it easier both for operators and new Cassandra developers.
 
-=== Backward Compatibility
+== Backward Compatibility
 
 We support backward compatibility. All properties which have changed names can still be set with the old name. Wherever the value format was also changed from numeric value to number + unit value, you can still use the old name + the old numeric value format. 
 For a full list of parameter changes/mapping of old to new parameters and what to expect, please refer to the link:/doc/4.1/cassandra/configuration/configuration.html[documentation^].
 
-=== Upgrade Advice
+== Upgrade Advice
 
 No matter whether you choose to use the old or the new names and values format on upgrade, please verify your configuration parameters during startup by checking loaded cassandra.yaml values in the logs as well as the link:/doc/latest/cassandra/new/virtualtables.html#virtual-tables[Settings Virtual Table^]. Some properties have default null values which are changed programmatically later on and are visible when you query the Settings Virtual Table. For backward compatibility, the Settings Virtual Table contains both the old and the new parameters with the old and the new value format. The only exception at the moment are the following three parameters: `key_cache_save_period`, `row_cache_save_period`, and `counter_cache_save_period` which appear only once with the new value format. The old names and value format can be used at least until the next major release.
 

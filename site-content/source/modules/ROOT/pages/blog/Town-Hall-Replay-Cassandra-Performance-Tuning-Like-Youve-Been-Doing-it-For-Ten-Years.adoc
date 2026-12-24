@@ -20,7 +20,7 @@ Presented by Josh McKenzie, Cassandra PMC Chair
 
 https://www.youtube.com/watch?v=f0F0dCThQ40[Watch the recording on YouTube]
 
-### Ways to Participate
+== Ways to Participate
 
 To catch an upcoming Town Hall, check out our https://www.meetup.com/cassandra-global/[Planet Cassandra Global Meetup Group^].
 

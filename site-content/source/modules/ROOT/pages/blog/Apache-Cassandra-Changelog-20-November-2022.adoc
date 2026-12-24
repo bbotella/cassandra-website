@@ -125,19 +125,19 @@ https://solutionsreview.com/data-integration/the-best-open-source-data-engineeri
 
 == Cassandra Tutorials & More
 
-==== A Java Developer Journey into Apache Cassandra
+=== A Java Developer Journey into Apache Cassandra
 
 *Cedrick Lunven*, Developer Advocate @ DataStax
 
 https://www.youtube.com/watch?v=ZYnWVOY6EWk[Watch the recording on YouTube]
 
-==== Setup Apache Cassandra on Local | CQL basics | Backend Engineer
+=== Setup Apache Cassandra on Local | CQL basics | Backend Engineer
 
 *Anubhav Shrivastava*
 
 https://www.youtube.com/watch?v=qXH9XKcsnmg[Watch the recording on YouTube]
 
-==== Apache Cassandra Lunch #114: Cassandra Virtual Tables
+=== Apache Cassandra Lunch #114: Cassandra Virtual Tables
 
 *Dipan Shah*, Database Consultant @ Anant Corp
 

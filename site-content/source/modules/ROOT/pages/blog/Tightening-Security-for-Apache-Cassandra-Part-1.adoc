@@ -17,7 +17,7 @@ image::blog/emarketer-chart.png[eMarketer chart]
 [#img-ecommerce]
 The growth in ecommerce also demands software that's both secure and scalable.
 
-=== Adoption of Apache Cassandra & Securing Data
+== Adoption of Apache Cassandra & Securing Data
 
 Apache Cassandra is the open source NoSQL database for mission-critical data. Its adoption grows day-by-day in the industry, and it’s used by all sizes of organizations serving varied technical and business domains, such as IT Financial Services, Healthcare, Retail, Government, and Education, to name a few. You can find some xref:blog/Apache-Cassandra-Usage-Report-2020.adoc[interesting statistics] from the 2020 survey about Apache Cassandra’s usage in the industry.
 
@@ -32,7 +32,7 @@ Data at rest refers to the data digitally stored for durability. Like data in tr
 In this series, we’re focused on securing data in transit. We will cover the security aspects in more detail in Part 2, but first, a few basics of security followed by how Apache Cassandra enables operators with configurable options for securing data in transit, meaning between client nodes and Cassandra server nodes and from server to server.
 
 
-=== Using TLS to secure data-in-transit
+== Using TLS to secure data-in-transit
 
 TLS (Transport Layer Security) is an industry-standard cryptographic protocol to secure data over the wire between two computers. Typically, this is between a web server and a browser. It is a successor of SSL (Secure Socket Layer) protocol and many times you would notice SSL and TLS are used interchangeably by technologists for higher-level discussions. Here are some good https://www.internetsociety.org/deploy360/tls/basics/[guides^] for learning about TLS basics and understanding the https://www.ssl.com/article/ssl-tls-handshake-overview/[TLS Handshake^] between client and server.
 
@@ -40,6 +40,6 @@ TLS requires the server to have an asymmetric key pair https://protonmail.com/bl
 
 Apart from some https://www.internetsociety.org/deploy360/tls/basics/[higher level challenges^] with TLS, there are also operational challenges you will need to consider, which we will cover in Part 2. Next time, we will look at storing your private key and password, credential rotations, operations at scale, and how to configure TLS/mTLS on the server-side.
 
-=== Want to learn more about Apache Cassandra’s security features?
+== Want to learn more about Apache Cassandra’s security features?
 
 Head to our https://cassandra.apache.org/doc/trunk/cassandra/operating/security.html[Security documentation] section for more details.

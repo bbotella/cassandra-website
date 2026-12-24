@@ -24,7 +24,7 @@ Presented by Josh McKenzie, Cassandra PMC Chair
 
 Presented by Dinesh Joshi, Cassandra PMC member and software engineer at Apple
 
-### Watch the Replay
+== Watch the Replay
 
 https://www.youtube.com/watch?v=23-QqIBORNg[Watch the recording on YouTube]
 
@@ -32,7 +32,7 @@ If you’d like to learn more about CEP-28, you can watch the full replay of the
 
 https://www.youtube.com/watch?v=gImCuUCwb0Q[Watch the recording on YouTube]
 
-### Ways to Participate
+== Ways to Participate
 
 To catch an upcoming Town Hall, check out our Planet Cassandra Global Meetup Group.  
 

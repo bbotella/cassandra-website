@@ -14,7 +14,7 @@ There will be no new features or breaking API changes in future Beta or GA build
 
 Quality in distributed infrastructure software takes time and this release is no exception. Open source projects are only as strong as the community of people that build and use them, so your feedback is a critical part of making this the best release in project history; share your thoughts on the xref:community.adoc[user or dev mailing lists] or in the xref:community.adoc[#cassandra ASF slack channel].
 
-==== Redefining the elasticity you should expect from your distributed systems with Zero Copy Streaming
+== Redefining the elasticity you should expect from your distributed systems with Zero Copy Streaming
 
 *5x faster scaling operations*
 
@@ -22,7 +22,7 @@ Cassandra streams data between nodes during scaling operations such as adding a 
 
 Globally distributed systems have unique consistency caveats and Cassandra keeps the data replicas in sync through a process called repair. Many of the fundamentals of the algorithm for incremental repair were rewritten to harden and https://thelastpickle.com/blog/2018/09/10/incremental-repair-improvements-in-cassandra-4.html[optimize incremental repair,window=_blank] for a faster and less resource intensive operation to maintain consistency across data replicas.
 
-==== Giving you visibility and control over what’s happening in your cluster with real time Audit Logging and Traffic Replay
+== Giving you visibility and control over what’s happening in your cluster with real time Audit Logging and Traffic Replay
 
 *Enterprise-grade security & observability*
 
@@ -32,11 +32,11 @@ There are https://thelastpickle.com/blog/2018/05/08/cassandra-4.0-datacentre-sec
 
 For years, the primary way to observe Cassandra clusters has been through JMX and open source tools such as Instaclustr’s https://github.com/instaclustr/cassandra-exporter[Cassandra Exporter,window=_blank] and DataStax’s https://github.com/datastax/metric-collector-for-apache-cassandra[Metrics Collector,window=_blank]. In this most recent version of Cassandra you can selectively expose system metrics or configuration settings via https://thelastpickle.com/blog/2019/03/08/virtual-tables-in-cassandra-4_0.html[Virtual Tables,window=_blank] that are consumed like any other Cassandra table. This delivers flexibility for operators to ensure that they have the signals in place to keep their deployments healthy.
 
-==== Looking to the future with Java 11 support and ZGC
+== Looking to the future with Java 11 support and ZGC
 
 One of the most exciting features of Java 11 is the new https://thelastpickle.com/blog/2018/08/16/java11.html[Z Garbage Collector (ZGC),window=_blank] that aims to reduce GC pause times to a max of a few milliseconds with no latency degradation as heap sizes increase. This feature is still experimental and thorough testing should be performed before deploying to production. These improvements significantly improve the node availability profiles from garbage collection on a cluster which is why this feature has been included as experimental in the Cassandra 4.0 release.
 
-==== Part of a vibrant and healthy ecosystem
+== Part of a vibrant and healthy ecosystem
 
 The third-party ecosystem has their eyes on this release and a number of utilities have already added support for Cassandra 4.0. These include the client driver libraries, Spring Boot and Spring Data, Quarkus, the DataStax Kafka Connector and Bulk Loader, The Last Pickle’s Cassandra Reaper tool for managing repairs, Medusa for handling backup and restore, the Spark Cassandra Connector, The Definitive Guide for Apache Cassandra, and the list goes on.
 

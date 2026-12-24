@@ -18,7 +18,7 @@ A discussion on Walmart's successful use of Apache Cassandra to enhance data man
 
 https://www.youtube.com/watch?v=zIHkSLYVvMM[Watch the recording on YouTube]
 
-### Ways to Participate
+== Ways to Participate
 
 To catch an upcoming Town Hall, check out our https://www.meetup.com/cassandra-global/[Planet Cassandra Global Meetup Group^]. To view previous Town Hall recordings, visit the https://www.youtube.com/watch?v=f0F0dCThQ40&list=PLqcm6qE9lgKKpeO7AgGWcLB6dsz0vS4y1[Planet Cassandra YouTube Channel^]. 
 
