@@ -1,0 +1,22 @@
+++++
+<section class="wrap block community-intro">
+++++
+
+image::cassandra-community-2023.jpg[The Apache Cassandra community at a 2023 gathering,720,420]
+
+++++
+<div>
+  <h2>Join the community</h2>
+++++
+
+Ask a question, propose a change or help another user. The project makes decisions in public on its mailing lists.
+
+[subs="macros"]
+++++
+  xref:community.adoc#discussions[Join a discussion,role=text-link]
+  xref:community.adoc#how-to-contribute[Start contributing,role=text-link]
+  xref:events.adoc[Community events,role=text-link]
+  <a class="text-link" href="https://www.apache.org/events/current-event.html">Upcoming ASF events</a>
+</div>
+</section>
+++++

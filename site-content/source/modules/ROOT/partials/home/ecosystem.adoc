@@ -1,0 +1,18 @@
+++++
+<section class="wrap block ecosystem">
+  <div>
+    <h2>Apache Cassandra ecosystem</h2>
+++++
+
+Our ecosystem includes a range of third-party Cassandra projects, tools, products, and services that may be useful to end users.
+
+[subs="macros"]
+++++
+  </div>
+  <div>
+    xref:download.adoc#drivers[Drivers and tools,role=text-link]
+    xref:ecosystem.adoc[Explore the ecosystem,role=text-link]
+    xref:Apache-Cassandra-5.0-Moving-Toward-an-AI-Driven-Future.adoc[What’s new in 5.0,role=text-link]
+  </div>
+</section>
+++++

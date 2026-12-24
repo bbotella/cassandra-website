@@ -1,0 +1,113 @@
+[subs="macros"]
+++++
+<section class="wrap block">
+  <div class="section-title">
+    <h2>How Apache Cassandra works</h2>
+    xref:cassandra-basics.adoc[Cassandra Basics,role=text-link]
+  </div>
+++++
+
+[.feature-lead]
+Apache Cassandra is an open source NoSQL distributed database trusted by thousands of companies for scalability and high availability without compromising performance. Linear scalability and proven fault-tolerance on commodity hardware or cloud infrastructure make it the perfect platform for mission-critical data.
+
+++++
+<div class="features">
+<div class="feature nodes">
+  <h3>Multi-region replication</h3>
+++++
+
+Keep copies of your data in multiple datacenters and serve reads close to your users.
+
+++++
+<details>
+  <summary>Distributed</summary>
+++++
+
+Cassandra is suitable for applications that can't afford to lose data, even when an entire data center goes down. There are no single points of failure. There are no network bottlenecks. Every node in the cluster is identical.
+
+++++
+</details>
+<details>
+  <summary>Hybrid</summary>
+++++
+
+Masterless architecture and low latency means Cassandra will withstand an entire data center outage with no data loss—across public or private clouds and on-premises.
+
+++++
+</details>
+<details>
+  <summary>Fault Tolerant</summary>
+++++
+
+Cassandra's support for replicating across multiple datacenters is best-in-class, providing lower latency for your users and the peace of mind of knowing that you can survive regional outages. Failed nodes can be replaced with no downtime.
+
+++++
+</details>
+</div>
+<div class="feature scales">
+  <h3>Horizontal scaling</h3>
+++++
+
+Add nodes to increase storage and throughput while the cluster continues to serve traffic.
+
+++++
+<details>
+  <summary>Scalable</summary>
+++++
+
+Read and write throughput both increase linearly as new machines are added, with no downtime or interruption to applications.
+
+++++
+</details>
+<details>
+  <summary>Elastic</summary>
+++++
+
+Cassandra streams data between nodes during scaling operations such as adding a new node or datacenter during peak traffic times. Zero Copy Streaming makes this up to 5x faster without vnodes for a more elastic architecture particularly in cloud and Kubernetes environments.
+
+++++
+</details>
+<details>
+  <summary>Performant</summary>
+++++
+
+Cassandra http://vldb.org/pvldb/vol5/p1724_tilmannrabl_vldb2012.pdf[consistently outperforms,window=_blank] popular NoSQL alternatives in benchmarks and real applications, primarily because of fundamental architectural choices.
+
+++++
+</details>
+</div>
+<div class="feature tuning">
+  <h3>Tunable consistency</h3>
+++++
+
+Choose how many replicas must respond to a read or write, one request at a time.
+
+++++
+<details>
+  <summary>You're In Control</summary>
+++++
+
+Choose between synchronous or asynchronous replication for each update. Highly available asynchronous operations are optimized with features like Hinted Handoff and Read Repair.
+
+++++
+</details>
+<details>
+  <summary>Security and Observability</summary>
+++++
+
+The audit logging feature for operators tracks the DML, DDL, and DCL activity with minimal impact to normal workload performance, while the fqltool allows the capture and replay of production workloads for analysis.
+
+++++
+</details>
+<details>
+  <summary>Focus on Quality</summary>
+++++
+
+To ensure reliability and stability, Cassandra is tested on clusters as large as 1,000 nodes and with hundreds of real world use cases and schemas tested with replay, fuzz, property-based, fault-injection, and performance tests.
+
+++++
+</details>
+</div>
+</div>
+</section>
+++++
