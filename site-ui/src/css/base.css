@@ -29,24 +29,22 @@
 }
 
 html {
-  --mono: "JetBrains Mono", monospace;
-  --bg: #061225;
-  --ink: #f3f9ff;
-  --body: #c3d3e6;
-  --muted: #a0b6d2;
-  --line: #253952;
-  --tint: #0a1c33;
-  --tint-strong: #123954;
-  --accent: #65e7f2;
-  --action: #70ebf2;
-  --on-action: #06162a;
-  --hover: #b7fbff;
-  --focus: #ffcc78;
+  --bg: #fff;
+  --ink: #0c2640;
+  --body: #41576b;
+  --muted: #536b80;
+  --line: #dce5eb;
+  --tint: #f3f8fb;
+  --tint-strong: #def2f9;
+  --accent: #006f96;
+  --action: #006f96;
+  --on-action: white;
+  --hover: #004e72;
+  --focus: #0076bf;
   --head: inter, system-ui, sans-serif;
-  --radius: 6px;
-  --shadow: 0 18px 42px #0005;
-
-  color-scheme: dark;
+  --mono: "JetBrains Mono", monospace;
+  --radius: 9px;
+  --shadow: 0 16px 40px rgb(4 46 72 / 10%);
 }
 
 * {
@@ -252,9 +250,9 @@ p {
 }
 
 .secondary {
-  border: 1px solid #3c526a;
+  border: 1px solid #bccee0;
   color: var(--ink);
-  background: #0b1c33;
+  background: var(--bg);
 }
 
 .secondary:hover {

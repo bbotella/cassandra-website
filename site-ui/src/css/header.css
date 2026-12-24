@@ -119,6 +119,7 @@ kbd {
 }
 
 .download {
+  background: var(--ink);
   min-height: 41px;
   padding: 0 18px;
   font-size: 14px;
@@ -143,4 +144,8 @@ kbd {
     flex-wrap: wrap;
     max-height: none;
   }
+}
+
+.download:hover {
+  background: var(--hover);
 }
