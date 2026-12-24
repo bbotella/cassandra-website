@@ -34,7 +34,7 @@ You can use this as a template for writing an email to the PMC for event approva
 
 I would like to kindly request the PMC's approval for my upcoming {In-Person|Online} event.
 
-My event, {EVENT NAME}, is set to take place on {DATE}. It will be focused on Apache Cassandra and will take the following format:
+My event, {EVENT NAME}, is set to take place on \{DATE}. It will be focused on Apache Cassandra and will take the following format:
 
 {Briefly explain the event format - include things like the number of tracks, length of the talks, types of talks, and whether the event will be online or in-person}
 

@@ -1,0 +1,19 @@
+<div class="page-head" id="home-content">
+  <div class="wrap">
+    <div class="crumb">
+      <a href="{{{siteRootPath}}}/_/index.html">Home</a> {{{icon 'next'}}}
+      {{#if back}}
+        <a href="{{{siteRootPath}}}/_/{{destination}}.html">{{back}}</a> {{{icon 'next'}}}
+      {{/if}}
+      {{{page.title}}}
+    </div>
+    <h1{{#if page.attributes.heading-id}} id="{{page.attributes.heading-id}}"{{/if}}>{{{page.title}}}</h1>
+    {{#if page.attributes.post-date}}
+      <p>{{page.attributes.post-date}}{{#if page.attributes.post-author}} | {{page.attributes.post-author}}{{/if}}</p>
+    {{else if page.attributes.intro}}
+      <p>{{page.attributes.intro}}</p>
+    {{else if (eq page.layout 'resources')}}
+      <p>{{page.description}}</p>
+    {{/if}}
+  </div>
+</div>

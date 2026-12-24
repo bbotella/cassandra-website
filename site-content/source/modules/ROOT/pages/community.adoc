@@ -42,7 +42,7 @@ Read the https://www.apache.org/foundation/policies/conduct[Apache Code of Condu
 ------
 [#discussions]
 [discrete]
-== Discussions
+== [[join-the-conversation]]Discussions
 If you are a Cassandra user or if you want to learn more, we invite you to join these channels created specifically for end user questions and discussions.
 
 Please read the guide on how to xref:community/ask_good_questions.adoc[Ask Good Questions].
@@ -426,7 +426,7 @@ Committers are members of a project development community who have been granted 
 
 [openblock, float25 full-800]
 ----------
-[discrete]
+[discrete#reporting-bugs]
 === Reporting Bugs
 
 ----------

@@ -75,7 +75,7 @@ LogMessage: user:anonymous|host:127.0.0.1:7000|source:/127.0.0.1|port:53418|time
 
 Auditlog can be configured using https://github.com/apache/cassandra/blob/trunk/conf/cassandra.yaml#L1216-L1234[cassandra.yaml,window=_blank]. If you want to try Auditlog on one node, it can also be enabled and configured using `nodetool`.
 
-==== cassandra.yaml configurations for AuditLog
+=== cassandra.yaml configurations for AuditLog
 * `enabled`: This option enables/ disables audit log
 * `logger`: Class name of the logger/ custom logger.
 * `audit_logs_dir`: Auditlogs directory location, if not set, default to cassandra.logdir.audit or cassandra.logdir + /audit/
@@ -89,7 +89,7 @@ Note: BinAuditLogger configurations can be tuned using cassandra.yaml properties
 
 List of available categories are: QUERY, DML, DDL, DCL, OTHER, AUTH, ERROR, PREPARE
 
-==== NodeTool command to enable AuditLog
+=== NodeTool command to enable AuditLog
 `enableauditlog`: Enables AuditLog with yaml defaults. yaml configurations can be overridden using options via nodetool command.
 
 ----
@@ -112,14 +112,14 @@ nodetool enableauditlog
 
 `--logger` Logger name to be used for AuditLogging. Default BinAuditLogger. If not set the value from cassandra.yaml will be used
 
-==== NodeTool command to disable AuditLog
+=== NodeTool command to disable AuditLog
 `disableauditlog`: Disables AuditLog.
 
 ----
 nodetool disableuditlog
 ----
                
-==== NodeTool command to reload AuditLog filters
+=== NodeTool command to reload AuditLog filters
 `enableauditlog`: NodeTool enableauditlog command can be used to reload auditlog filters when called with default or previous `loggername` and updated filters
 
 ----

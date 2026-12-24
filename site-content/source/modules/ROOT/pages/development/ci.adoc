@@ -1,6 +1,7 @@
+= Continuous Integration
 :page-layout: basic
-
-== Continuous Integration
+:page-heading-id: continuous-integration
+:leveloffset: -1
 
 The project has three separate CI surfaces.  Knowing which one applies saves a lot of time.
 

@@ -1,6 +1,7 @@
+= Contributing Code Changes
 :page-layout: basic
-
-== Contributing Code Changes
+:page-heading-id: contributing-code-changes
+:leveloffset: -1
 
 === Choosing What to Work on
 

@@ -8,17 +8,17 @@
 
 image::blog/cday-20221110-wakanda_forever.png[Cassandra Day + Wakanda Forever]
 
-=== Calling all developers!
+== Calling all developers!
 
 The Apache Cassandra community invites you to join an action-packed day of superhero events held simultaneously across 3 cities on November 10 -- *Santa Clara* CA, *Bellevue* WA and *Houston* TX!
 
-=== Background
+== Background
 
 Cassandra Days focus on the open source Apache Cassandra project and the community that supports the project. Everyone (whether they are an individual user, contributor, or company) is welcome to attend and help organize these events.
 
 These events are an opportunity for Apache Cassandra users, enthusiasts, and community members to share their experiences working with Cassandra daily, hear talks and participate in workshops for NoSQL beginners & experts.
 
-=== Event info
+== Event info
 
 WORKSHOP - Attend in-person in one of the cities and join us for complimentary two-hour hands-on workshop to learn how to build applications on Cassandra. Participants receive a voucher to take the Cassandra test at a later date to get certified.
 

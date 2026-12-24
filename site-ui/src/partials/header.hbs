@@ -1,16 +1,20 @@
-{{#with page.post-date}}
-    <meta name="post date" content="{{this}}">
-    {{/with}}
-    {{#with page.post-author}}
-    <meta name="post author" content="{{this}}">
-    {{/with}}
-    <meta property="og:type" content="website" />
-     {{#with page.attribute.ogtitle}}
-	    <meta property="og:title" content="Roy Law Group – Disability Insurance Lawyers in Portland &amp; Seattle" />
-     {{/with}}
-    {{#with page.description}}
-	<meta property="og:description" content="{{{page.description}}}" />
-    {{/with}}
-	<meta property="og:url" content="{{{site.url}}}" />
-	<meta property="og:site_name" content="Apache Cassandra" />
-{{> header-content}}
+<header class="mast" id="top-nav">
+  <div class="wrap bar">
+    <a class="brand" href="{{{siteRootPath}}}/_/index.html">
+      <img width="180" height="40" alt="Apache Cassandra® home" src="{{{uiRootPath}}}/img/cassandra.png">
+    </a>
+    <button class="toggle" hidden aria-expanded="false" aria-label="Menu" aria-controls="sections">{{{icon 'menu'}}}</button>
+    {{> header-nav}}
+    <div class="actions">
+      {{#if (eq env.DOCSEARCH_ENGINE 'lunr')}}
+      <button class="open-search" hidden aria-label="Search the website" aria-haspopup="dialog">
+        {{{icon 'search'}}}<span>Search</span><kbd>/</kbd>
+      </button>
+      {{/if}}
+      <a class="button download" href="{{{siteRootPath}}}/_/download.html">{{{icon 'download'}}}Download</a>
+    </div>
+  </div>
+</header>
+{{#if (eq env.DOCSEARCH_ENGINE 'lunr')}}
+  {{> search}}
+{{/if}}

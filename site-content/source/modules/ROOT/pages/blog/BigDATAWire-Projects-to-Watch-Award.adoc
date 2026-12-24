@@ -11,7 +11,7 @@ We are pleased to announce that Apache Cassandra has been recognized in the seve
 
 Apache Cassandra was recognized with the following honor: 
 
-=== Readers’/Editors’ Choice:  Top 3 Data and AI Open Source Projects To Watch
+== Readers’/Editors’ Choice:  Top 3 Data and AI Open Source Projects To Watch
  
 The BigDATAwire awards recognize companies and products that have made a difference in the big data community this year and provide insight into the state of the industry. The Apache Cassandra community was congratulated by the Managing Editor, Alex Woodie: “Congratulations to all of the winners of the 2022 Readers’ Choice Awards. Companies have a lot of product choices in the big data space today, but thanks to our dedicated readers, we know which ones have gained traction in the real world.”
 

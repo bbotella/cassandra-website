@@ -1,0 +1,147 @@
+/* Searchable archives */
+.collection .prose {
+  font-size: 16px;
+}
+
+.collection .inner > p {
+  max-width: 78ch;
+}
+
+.collection .inner > h2 {
+  max-width: 42ch;
+  font-size: 24px;
+}
+
+.filter {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin: 30px 0;
+  font-size: 15px;
+  color: var(--muted);
+}
+
+.filter label {
+  flex: 1;
+  background: var(--tint);
+  padding: 8px 18px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  max-width: 570px;
+}
+
+.filter input {
+  color: var(--ink);
+}
+
+.list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.card {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: clamp(20px, 2vw, 30px);
+  background: var(--bg);
+  font-size: 15px;
+}
+
+.card > .content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.card h2,
+.card h3 {
+  margin: 0 0 12px;
+  font-size: 22px;
+  letter-spacing: -0.025em;
+}
+
+.card h4,
+.card .entry-date {
+  font-size: 14px;
+  font-weight: 530;
+  color: var(--muted);
+  margin: 0 0 16px;
+}
+
+.card .card-btn p {
+  margin: 0;
+}
+
+.card .card-btn {
+  margin-top: auto;
+}
+
+.card .card-header img {
+  max-height: 55px;
+  object-fit: contain;
+  margin: 0;
+}
+
+.case-studies .card-header p {
+  background: #fff;
+  padding: 14px;
+  display: grid;
+  height: 100px;
+  place-items: center;
+  border-radius: 9px;
+}
+
+.case-studies .card-header .image img {
+  margin: 0;
+  max-height: 65px;
+}
+
+.level {
+  display: block;
+  margin-bottom: 15px;
+}
+
+.blog-landing .list {
+  display: block;
+  max-width: 990px;
+}
+
+.blog-landing .card {
+  border: 0;
+  border-radius: 0;
+  border-top: 1px solid var(--line);
+  padding: 32px 0;
+  font-size: 16px;
+}
+
+.blog-landing .card :is(h2, h3) {
+  font-size: clamp(23px, 2vw, 29px);
+}
+
+.blog-landing .card :is(h4, .entry-date) {
+  margin: 8px 0 15px;
+}
+
+.blog-landing .card :is(h2, h3) a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.blog-landing .card :is(h2, h3) a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.blog-landing .card p {
+  max-width: 75ch;
+}
+
+.grid-list-wide {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid-list-wide .card-content img {
+  max-height: 220px;
+  object-fit: contain;
+}

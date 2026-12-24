@@ -1,0 +1,3 @@
+{{#with (resolvePageURL target)}}
+  <a{{#if ../teaser}} class="text-link"{{/if}} href="{{relativize this}}">{{../label}} {{#if ../teaser}}{{{icon 'arrow'}}}{{else}}{{{icon 'next'}}}{{/if}}</a>
+{{/with}}

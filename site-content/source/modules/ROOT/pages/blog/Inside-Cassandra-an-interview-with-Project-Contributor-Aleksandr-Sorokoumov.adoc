@@ -10,11 +10,11 @@ If communities are the heart of a project, contributors are the lifeblood that k
  
 image::blog/inside-Cassandra-Aleksandr-Sorokoumov.png[Aleksandr Sorokoumov]
 
-=== About Our Contributor
+== About Our Contributor
 
 Based in Germany, Aleksandr Sorokoumov is a software engineer at Confluent, where he works on ksqlDB, a database purpose-built for stream processing applications. Previously, he was employed at DataStax working on DSE storage engine and AstraDB, a cloud-native database built on top of Apache Cassandra. As well as contributing code to the project, he’s also begun contributing technical write-ups to share some of his hard-fought-for experience with users and contributors.
 
-=== Contributor Questions
+== Contributor Questions
 
 *Question:* What are you currently working on, or have worked on, in the past for the Apache Cassandra project?
 
@@ -36,7 +36,7 @@ With many upcoming exciting features in-flight, it takes constant effort from ev
 
 *Question:* What areas of interest and fields are you passionate about in your career?
 
-*Answer:* I am passionate about distributed databases and streaming systems. One of the aspects I love about these fields is the bi-directional feedback loop between industry and academia. On the one hand, concepts behind systems like Apache Cassandra were first described in research publications. For example, link:/doc/latest/cassandra/new/transientreplication.html[Transient Replication] implements an algorithm published in http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.146.3429&rep=rep1&type=pdf[a paper in 1986^]. How cool is that? On the other hand, the communities working on production systems contribute back new theoretical approaches. A recent example is https://cwiki.apache.org/confluence/x/FQRACw[Accord^], which is a leaderless protocol for distributed transactions.
+*Answer:* I am passionate about distributed databases and streaming systems. One of the aspects I love about these fields is the bi-directional feedback loop between industry and academia. On the one hand, concepts behind systems like Apache Cassandra were first described in research publications. For example, link:/doc/latest/cassandra/managing/operating/transientreplication.html[Transient Replication] implements an algorithm published in http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.146.3429&rep=rep1&type=pdf[a paper in 1986^]. How cool is that? On the other hand, the communities working on production systems contribute back new theoretical approaches. A recent example is https://cwiki.apache.org/confluence/x/FQRACw[Accord^], which is a leaderless protocol for distributed transactions.
 
 Successful projects in these areas often live for a long time and have a massive impact on the entire industry. Apache Cassandra is 13 years old, an impressive age for a piece of software, yet we have an energetic community and so many exciting upcoming features.
 
@@ -52,7 +52,7 @@ Successful projects in these areas often live for a long time and have a massive
 
 *Answer:* I like to learn new skills in my free time. I am currently learning how to play an electric guitar.
 
-=== How to contribute
+== How to contribute
 
 As well as the diving into failing tests, as mentioned above, a good starting point for anyone wanting to help with code is our unassigned “Starter Tickets” for versions 4.0.x and 4.1.x, which you’ll find listed on https://issues.apache.org/jira/secure/RapidBoard.jspa?rapidView=484&quickFilter=2162&quickFilter=2160[this kanban board^]. Just remember to assign yourself to the ticket and acknowledge the status, such as ‘Work in Progress’ and ‘Needs Committer/Patch Available’ when you submit your patch.
 

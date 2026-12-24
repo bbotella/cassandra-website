@@ -1,0 +1,48 @@
+[subs="macros"]
+++++
+<section class="quotes">
+<div class="wrap block">
+  <div class="section-title">
+    <h2>From the case study archive</h2>
+    xref:case-studies.adoc[All case studies,role=text-link]
+  </div>
+++++
+
+Cassandra is used by thousands of companies with large active data sets.
+
+++++
+<div class="reel" data-reel>
+  <div class="track" role="group" aria-label="Case study quotes" tabindex="0">
+++++
+
+[quote,"Elliott Sims Senior Systems Administrator, Backblaze"]
+____
+“We needed something that would handle really high write throughput and keep scaling on the write throughput. That forced us to look at distributed stores, and Apache Cassandra was the option that fitted what we needed.”
+____
+
+[quote,"Isaac Reath, Software Engineering Team Lead, NoSQL Infrastructure at Bloomberg"]
+____
+“Since 2016, application engineers at Bloomberg have turned to Cassandra because it’s easy to use, easy to scale, and always available. We serve up more than 20 billion requests per day on a nearly 1 PB dataset across a fleet of 1,700+ Cassandra nodes.”
+____
+
+[quote,"Charles Herring, CTO of WitFoo"]
+____
+“Humankind is at a pivotal point in history, that requires us to work together to find new innovative ways to process the petabytes of data we create every day, and the WitFoo R&D team has found a friend in Cassandra through our endeavors to meet big-data needs in cybersecurity operations.”
+____
+
+[quote,"Vinay Chella, Netflix Engineering Manager"]
+____
+“Netflix uses Apache Cassandra heavily to satisfy its ever-growing persistence needs on its mission to entertain the world. We have been experimenting and partially using the 4.0 beta in our environments and its features like Audit Logging and backpressure.”
+____
+
+++++
+  </div>
+    <div class="pager" hidden>
+      <span class="sr-only" role="status"></span>
+      <button aria-label="Previous story">←</button>
+      <button aria-label="Next story">→</button>
+    </div>
+</div>
+</div>
+</section>
+++++

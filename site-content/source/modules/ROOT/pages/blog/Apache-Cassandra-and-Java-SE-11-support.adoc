@@ -19,7 +19,7 @@ and supported, giving all of our users a feeling of stability, predictability, a
 
 While earlier versions of Apache Cassandra are built for the Java 8 platform, with the release of version 4.0.2, Cassandra's support for Java 11 will no longer be experimental. We will support Java 11 as our LTS release of choice.
 
-=== Better Performance with Better Garbage Collection
+== Better Performance with Better Garbage Collection
 
 Java 11 has many improvements over Java 8. One significant advantage is the choice of garbage collectors—the process Java uses to remove data that is no longer needed from memory—which can significantly impact microservice performance. Garbage collection can cause unpredictable pauses in Java applications, so any improvements are welcome. There are three promising garbage collectors in Java 11: G1GC, Shenandoah and ZGC, although we can’t expressly recommend ZGC or a LTS release as it is only "experimental" in JDK11 and https://openjdk.java.net/jeps/377[not fully supported until JDK15^].
 
@@ -30,7 +30,7 @@ In contrast to ZGC, the Shenandoah is a low-latency garbage collector that is fu
 
 The other low-latency garbage collector option is the https://docs.oracle.com/en/java/javase/11/gctuning/z-garbage-collector1.html#GUID-A5A42691-095E-47BA-B6DC-FB4E5FAA43D0[Z Garbage Collector^], and, as we’ve mentioned, ZGC is still experimental in Java 11 and not officially recommended. With careful testing and evaluation, it is possible to use ZGC. It is a scalable, low-latency garbage collector with sub-microsecond maximum pause times. In addition to its ability to handle much larger heaps, it could dramatically improve the performance of a microservice-based architecture https://jaxenter.com/apache-cassandra-java-174575.html[ZGC shows promise^] for those that cannot avoid heaps above 31GB.
 
-=== Other Improvements in Java 11
+== Other Improvements in Java 11
 
 Java 11 offers a https://medium.com/skills-matter/key-reasons-to-adopt-java-11-f281072b18d9[number
 of other improvements^], such as suites and protocol have been updated to include TLS v1.3 and associated supporting technologies, performance enhancements, and better in-memory storage for strings. Many of these enhancements are immediately utilized by the Apache Cassandra architecture. We hope that support for Java 11 will show significant performance improvements for our users. We are also working on adding Java 17 support with a future major release.

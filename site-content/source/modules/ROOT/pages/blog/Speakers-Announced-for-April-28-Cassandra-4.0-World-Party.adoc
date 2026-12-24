@@ -12,7 +12,7 @@ Talks will be fast, five-minute Ignite-style presentations. Sessions will also f
 
 Today we’re excited to share the confirmed speakers and schedule for the event:
 
-==== 5:00 - 6:00am UTC | Moderated by Jeremy Hanna
+== 5:00 - 6:00am UTC | Moderated by Jeremy Hanna
 
 * Introduction to Apache Cassandra™ 4.0
 * Downside of Incremental Repairs by Payal Kumari
@@ -21,7 +21,7 @@ Today we’re excited to share the confirmed speakers and schedule for the event
 * Understanding Cassandra by Pradeep Gopal
 * Fun and Games
 
-==== 1:00 - 2:00pm UTC | Moderated by Ekaterina Dimitrova + Patrick McFadin
+== 1:00 - 2:00pm UTC | Moderated by Ekaterina Dimitrova + Patrick McFadin
 
 * Introduction to Apache Cassandra™ 4.0
 * Cassandra Robustness: Errors I Made and You Cannot Anymore! by Carlos Rolo
@@ -30,7 +30,7 @@ Today we’re excited to share the confirmed speakers and schedule for the event
 * 11 Years of Cassandra by John Schulz
 * Fun and Games
 
-==== 9:00 - 10:00pm UTC | Moderated by Melissa Logan + Ben Bromhead
+== 9:00 - 10:00pm UTC | Moderated by Melissa Logan + Ben Bromhead
 
 * Introduction to Apache Cassandra™ 4.0
 * How Apache Cassandra™ Skills Help Women on a Path to Reentry in Tech by Autumn Capasso

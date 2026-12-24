@@ -1,5 +1,5 @@
 = Apache Cassandra Landing Page
-:page-layout: tutorials
+:page-layout: home
 :page-role: tiles
 :!sectids:
 

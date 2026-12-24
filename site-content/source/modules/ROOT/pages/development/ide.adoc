@@ -1,6 +1,7 @@
+= Building and IDE Integration
 :page-layout: basic
-
-== Building and IDE Integration
+:page-heading-id: building-and-ide-integration
+:leveloffset: -1
 
 === Prerequisites
 
@@ -68,7 +69,7 @@ are versioned.
 ====
 
 There are other tasks related to testing, and they are covered in
-link:testing.adoc[Testing] section.
+xref:development/testing.adoc[Testing] section.
 
 === Setting up Cassandra in IntelliJ IDEA
 

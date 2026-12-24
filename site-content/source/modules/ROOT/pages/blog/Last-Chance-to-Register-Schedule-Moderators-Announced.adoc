@@ -10,7 +10,7 @@ image::blog/apache-cassandra-world-party-logo.png[link="https://web.archive.org/
 
 The https://web.archive.org/web/20220716094101/https://www.cassandraworldparty.org/[Apache Cassandra World Party (CWP)^] is this *Wednesday, July 20, 2022*! CWP is a one-day virtual event, held in three time zones, that unites the global community to celebrate the people and the technology behind Apache Cassandra.
 
-=== Moderators Confirmed
+== Moderators Confirmed
 
 The event promises to be a lot of fun with fast and informative talks from the Cassandra community, where speakers are given five minutes and their slides auto-advance every minute whether they’re ready or not. Today, we’re pleased to announce that the moderators for each session will be:
 
@@ -22,7 +22,7 @@ The event promises to be a lot of fun with fast and informative talks from the C
 
 To see the full schedule for these sessions, visit https://web.archive.org/web/20220716094101/https://www.cassandraworldparty.org/. 
 
-=== Local Watch Party Update
+== Local Watch Party Update
 
 Unfortunately, we have some sad news to relay. As COVID-19 infection levels have reached a record high in the UK, we have taken the difficult decision to postpone the London Watch Party for the safety of attendees, but UK community members can still gather together online for the virtual event, which will take place between *1800-1900 UTC*. 
 

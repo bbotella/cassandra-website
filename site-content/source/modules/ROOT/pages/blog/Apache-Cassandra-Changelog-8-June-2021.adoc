@@ -51,7 +51,7 @@ As the project looks to the future, we are adding a roadmap page to the new {sit
 
 We’ve released new Apache Cassandra community videos: What is https://www.youtube.com/watch?v=CKdT6f6wQyo[Apache Cassandra]? and https://www.youtube.com/watch?v=kOf29M8qFts[What's New in Apache Cassandra 4.0]?. A big thank you goes to Ben Bromhead, Ekaterina Dimitrova, and Patrick McFadin for presenting and helping put these together! &#128079; Remember, if you weren’t able to attend Cassandra World Party, we’ve also uploaded all the recorded lightning talks to this https://www.youtube.com/watch?v=TZNrTlIazA0&list=PLqcm6qE9lgKLi4TD3azt3soaCjfXte32m[playlist].
 
-image::blog/youtube-whats_new_in_4.0.png[link="{site-url}img/youtube-whats_new_in_4.0.png"]
+image::blog/youtube-whats_new_in_4.0.png[link="{imagesdir}/blog/youtube-whats_new_in_4.0.png"]
 
 === Added
 

@@ -10,7 +10,7 @@ image::blog/apache-cassandra-world-party-logo.png[link="https://web.archive.org/
 
 As we near the release of Apache Cassandra 4.1, we are excited to announce the second annual https://web.archive.org/web/20220716094101/https://www.cassandraworldparty.org/[Apache Cassandra™ World Party^] (CWP) on *Wednesday, July 20, 2022*.
 
-=== What is the event?
+== What is the event?
 
 CWP is a special one-day event that brings together the global community for a fun and fast-paced virtual gathering that reflects who we are in all its diversity. 
 
@@ -20,7 +20,7 @@ To make CWP accessible to as many people as possible, we will run three, one-hou
 * July 20 1800 UTC
 * July 21 0100 UTC
 
-=== Submit a talk!
+== Submit a talk!
 
 To make it as easy as possible for anyone in the community to get involved, the format for the talks is very simple:
 

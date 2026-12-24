@@ -59,7 +59,7 @@ run loadPartitionDenylist
 
 === Other Denylist Configuration
 
-Other aspects of the denylist are https://cassandra.apache.org/doc/trunk/cassandra/configuration/cass_yaml_file.html[controlled via properties in `cassandra.yaml`^]. Operators can control whether reads, range reads, and/or writes fail for partitions listed in the denylist. They can also control the frequency of local node cache refreshes and the consistency level used to load the cache (higher consistency gives more accuracy at the cost of potentially not being able to complete the query while lower consistency increases the chances of a successful load while also increasing the potential to have stale or missed records in the denylist).
+Other aspects of the denylist are https://cassandra.apache.org/doc/latest/cassandra/managing/configuration/cass_yaml_file.html[controlled via properties in `cassandra.yaml`^]. Operators can control whether reads, range reads, and/or writes fail for partitions listed in the denylist. They can also control the frequency of local node cache refreshes and the consistency level used to load the cache (higher consistency gives more accuracy at the cost of potentially not being able to complete the query while lower consistency increases the chances of a successful load while also increasing the potential to have stale or missed records in the denylist).
 
 == The Client Perspective
 

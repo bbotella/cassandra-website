@@ -12,36 +12,36 @@ __This blog series aims to give a deeper dive into some of the key features of C
 
 When it comes to managing and retrieving large volumes of data at high speeds, Apache Cassandra is one of the top choices for distributed NoSQL databases. Its robust architecture and scalability make it a go-to solution for organizations dealing with vast amounts of data. Storage Attached Indexes (SAI) are one of the key features within the upcoming Apache Cassandra 5.0 release that stand to make Cassandra even more powerful. In this blog post, we'll explore what Apache Cassandra Storage Attached Indexes are, why they are valuable, and how they can help you optimize your data retrieval operations.
 
-=== What are Storage Attached Indexes?
+== What are Storage Attached Indexes?
 
 Apache Cassandra is designed to handle massive datasets distributed across multiple nodes, making it a popular choice for applications that require high availability and fault tolerance. However, retrieving data from a Cassandra cluster efficiently can be challenging due to its distributed nature and NoSQL data model. This is where Storage Attached Indexes come into play.
 
 Storage Attached Indexes, or SAI, are a new feature in Apache Cassandra 5.0. SAI provides an indexing mechanism that is closely integrated with the Cassandra storage engine to make data modeling easier for users. Unlike the traditional Cassandra secondary indexes, which had their limitations, SAI is designed to address these limitations and provide a more efficient and versatile indexing solution. 
 
-=== The Benefits of Storage Attached Indexes with Apache Cassandra
+== The Benefits of Storage Attached Indexes with Apache Cassandra
 
-==== 1. Improved Query Performance
+=== 1. Improved Query Performance
 
 The primary value proposition of SAI is its ability to significantly improve query performance. With traditional secondary indexes, queries often required full scans of the data, resulting in slow response times as the dataset grew. SAI, on the other hand, uses an efficient indexing mechanism that dramatically reduces the amount of data scanned during query execution. (See ‘Reduced Storage Overhead’ below for more on improved legacy index speeds.) SAI achieves this by building a more compact and precise index structure. This allows for faster data retrieval and reduced I/O operations, making it ideal for applications that require low-latency responses.
 
-==== 2. Reduced Storage Overhead
+=== 2. Reduced Storage Overhead
 
 Traditional secondary indexes in Cassandra often result in significant storage overhead, which can become problematic for applications with large datasets as the storage overhead grows linearly as the number of indexed columns on a table increases. SAI addresses this issue by minimizing the storage footprint required for indexing. Because it shares index elements common to an SSTable, SAI disk usage grows only marginally as more columns are indexed on a table/SSTable. By reducing storage overhead, SAI helps organizations save on infrastructure costs while still benefiting from improved query performance.
 
-==== 3. Support for a Wide Range of Queries
+=== 3. Support for a Wide Range of Queries
 
 One of the drawbacks of traditional Cassandra secondary indexes was their inability to support a wide range of query types. SAI, however, is designed to support complex queries, including numeric range queries, test suffix/prefix queries and boolean queries, making it a versatile solution for various use cases.
 
 Whether you need to retrieve data based on specific criteria or perform analytics on your Cassandra dataset, SAI can handle it efficiently.
 
-==== 4. Seamless Integration
+=== 4. Seamless Integration
 
 Apache Cassandra Storage Attached Indexes are designed to seamlessly integrate with existing Cassandra data models. This means that organizations can take advantage of SAI without the need for a complete overhaul of their database design. It offers backward compatibility with existing data structures, making the transition to SAI relatively smooth.
 
-==== 5. Eases Operational Task Burden 
+=== 5. Eases Operational Task Burden
 Apache Cassandra Storage Attached Indexes are attached to the normal Memtable/SSTable lifecycle, which means the index data mimics the structure/locality of backing table data. This makes operational tasks like streaming, importing data, and partial/resumable bootstrapping ultimately easier to execute. 
 
-=== How to Get Started with Storage Attached Indexes 
+== How to Get Started with Storage Attached Indexes
 
 To leverage the value of Apache Cassandra Storage Attached Indexes, you will need to upgrade to Cassandra 5.0. Once you've upgraded, you can start using SAI for your data modeling and query optimization needs.
 
@@ -55,11 +55,11 @@ To get started with Storage-Attached Indexing (SAI), we’ll do the following st
 
 The examples in the following quickstart topic show SAI indexes with non-partition key columns. 
 
-==== Create a database and keyspace
+=== Create a database and keyspace
 
 Follow the preliminary steps in the Astra DB documentation to create and launch your Astra DB database. In those steps, you’ll specify a keyspace. Name it `cycling`.
 
-==== Create a table
+=== Create a table
 
 Using `cqlsh` or the CQL Console, create a `cyclist_semi_pro` database table in the `cycling` keyspace or the keyspace name of your choice:
 
@@ -75,7 +75,7 @@ CREATE TABLE IF NOT EXISTS cycling.cyclist_semi_pro (
   PRIMARY KEY (id));
 ```
 
-==== Create an index using SAI
+=== Create an index using SAI
 To test a non-trivial query, you’ll need some SAI indexes. Use https://docs.datastax.com/en/cql/astra/docs/reference/cql-commands/create-custom-index.html[CREATE CUSTOM INDEX^] commands to create SAI indexes on a few non-primary-key columns in the `cyclist_semi_pro` table:
 
 ```
@@ -134,7 +134,7 @@ CREATE CUSTOM INDEX age_sai_idx ON cycling.cyclist_semi_pro (age) USING 'Storage
 CREATE CUSTOM INDEX lastname_sai_idx ON cycling.cyclist_semi_pro (lastname) USING 'StorageAttachedIndex' WITH OPTIONS = {'normalize': 'true', 'case_sensitive': 'false', 'ascii': 'true'};
 ```
 
-==== Add data to your table
+=== Add data to your table
 
 Use CQLSH `INSERT` commands to add some data to the `cyclist_semi_pro` database table:
 
@@ -161,7 +161,7 @@ INSERT INTO cycling.cyclist_semi_pro (id, firstname, lastname, age, affiliation,
 INSERT INTO cycling.cyclist_semi_pro (id, firstname, lastname, age, affiliation, country, registration) VALUES (20, 'Leslie', 'Boyd', 18, 'London Cyclists', 'GBR', '2012-12-15');
 ```
 
-==== Create and run a query using SAI.
+=== Create and run a query using SAI.
 
 To test a non-trivial query, you’ll need some SAI indexes. Use CREATE CUSTOM INDEX commands to create SAI indexes on a few non-primary-key columns in the `cyclist_semi_pro` table:
 

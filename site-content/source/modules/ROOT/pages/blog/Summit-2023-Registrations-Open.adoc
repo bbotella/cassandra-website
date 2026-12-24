@@ -8,13 +8,13 @@
 :!figure-caption:
 image::blog/summit-2023-1080x391.png[link="https://events.linuxfoundation.org/cassandra-summit/",window="_blank" alt="Cassandra Summit 2023"]
 
-=== Registration is now open for https://events.linuxfoundation.org/cassandra-summit/[Cassandra Summit 2023]!
+== Registration is now open for https://events.linuxfoundation.org/cassandra-summit/[Cassandra Summit 2023]!
 
 Book in for https://events.linuxfoundation.org/cassandra-summit/attend/about/[the biggest festival celebrating the world of Apache Cassandra], the community and the thriving ecosystem around our popular massively scalable open source NoSQL distributed database.
 
 This not to be missed two-day celebration will be held in San Jose, CA between March 13-14, 2023. We will also have pre-event training and activities running on March 12.
 
-==== https://events.linuxfoundation.org/cassandra-summit/register/[Click here to register today!^]
+=== https://events.linuxfoundation.org/cassandra-summit/register/[Click here to register today!^]
 
 https://events.linuxfoundation.org/cassandra-summit/[Cassandra Summit^] is an opportunity to connect with thousands of database practitioners, developers, engineers and influencers, and to take a deep dive into Apache Cassandra, and discover how it powers global enterprises every day (and night).
 

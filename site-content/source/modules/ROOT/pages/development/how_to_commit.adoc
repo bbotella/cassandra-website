@@ -50,13 +50,13 @@ How to commit and merging git-based contributions.
 For example, a hypothetical `+CASSANDRA-12345+` ticket is a bug fix that requires different code for cassandra-4.0, cassandra-4.1, cassandra-5.0 and trunk. The contributor supplied git fork+branches `+12345/4.0+`, `+12345/4.1+`, `+12345/5.0+` and `+12345/trunk+`.
 
 
-*On cassandra-4.0*:::
+.On cassandra-4.0
 [source,shell]
 ----
 git cherry-pick <sha-of-4.0-commit>
 ant realclean && ant jar # rebuild to make sure code compiles
 ----
-*On cassandra-4.1*:::
+.On cassandra-4.1
 [source,shell]
 ----
 git merge cassandra-4.0 -s ours --log
@@ -64,7 +64,7 @@ git cherry-pick -n <sha-of-4.1-commit>
 ant realclean && ant jar # rebuild to make sure code compiles
 git commit --amend # this will squash the 4.1 applied patch into the forward merge commit
 ----
-*On cassandra-5.0*:::
+.On cassandra-5.0
 [source,shell]
 ----
 git merge cassandra-4.1 -s ours --log
@@ -72,7 +72,7 @@ git cherry-pick -n <sha-of-5.0-commit>
 ant realclean && ant jar check # rebuild to make sure code compiles
 git commit --amend # this will squash the 5.0 applied patch into the forward merge commit
 ----
-*On cassandra-6.0*:::
+.On cassandra-6.0
 [source,shell]
 ----
 git merge cassandra-5.0 -s ours --log
@@ -80,7 +80,7 @@ git cherry-pick -n <sha-of-trunk-commit>
 ant realclean && ant jar check # rebuild to make sure code compiles
 git commit --amend # this will squash the trunk applied patch into the forward merge commit
 ----
-*On trunk*:::
+.On trunk
 [source,shell]
 ----
 git merge cassandra-6.0 -s ours --log
@@ -88,7 +88,7 @@ git cherry-pick -n <sha-of-trunk-commit>
 ant realclean && ant jar check # rebuild to make sure code compiles
 git commit --amend # this will squash the trunk applied patch into the forward merge commit
 ----
-*To Push*:::
+.To Push
 [source,shell]
 ----
 git push origin cassandra-4.0 cassandra-4.1 cassandra-5.0 cassandra-6.0 trunk --atomic -n # dryrun check
@@ -100,37 +100,37 @@ git push origin cassandra-4.0 cassandra-4.1 cassandra-5.0 cassandra-6.0 trunk --
 If the patch is for an older branch, and doesn't impact later branches
 (such as trunk), we still need to merge up and atomic push.
 
-*On cassandra-4.0*:::
+.On cassandra-4.0
 [source,shell]
 ----
 git cherry-pick <sha-of-4.0-commit>
 ant realclean && ant jar # rebuild to make sure code compiles
 ----
-*On cassandra-4.1*:::
+.On cassandra-4.1
 [source,shell]
 ----
 git merge cassandra-4.0 -s ours --log
 ant realclean && ant jar # rebuild to make sure code compiles
 ----
-*On cassandra-5.0*:::
+.On cassandra-5.0
 [source,shell]
 ----
 git merge cassandra-4.1 -s ours --log
 ant realclean && ant jar check # rebuild to make sure code compiles
 ----
-*On cassandra-6.0*:::
+.On cassandra-6.0
 [source,shell]
 ----
 git merge cassandra-5.0 -s ours --log
 ant realclean && ant jar check # rebuild to make sure code compiles
 ----
-*On trunk*:::
+.On trunk
 [source,shell]
 ----
 git merge cassandra-6.0 -s ours --log
 ant realclean && ant jar check # rebuild to make sure code compiles
 ----
-*To Push*:::
+.To Push
 [source,shell]
 ----
 git push origin cassandra-4.0 cassandra-4.1 cassandra-5.0 cassandra-6.0 trunk --atomic -n # dryrun check
@@ -143,14 +143,14 @@ How to commit and merging patch-based contributions.
 
 For example, a hypothetical `+CASSANDRA-12345+` ticket is a bug fix that requires different code for cassandra-4.0, cassandra-4.1, cassandra-5.0 and trunk. The contributor supplied provided the patch for the root branch `+12345-4.0.patch+`, and patches for the remaining branches `+12345-4.1.patch+`, `+12345-5.0.patch+` and `+12345-trunk.patch+`.
 
-*On cassandra-4.0*:::
+.On cassandra-4.0
 [source,shell]
 ----
 git am -3 12345-4.0.patch
 ant realclean && ant jar # rebuild to make sure code compiles
 git commit --amend # Notice this will squash the 4.0 applied patch into the forward merge commit
 ----
-*On cassandra-4.1*:::
+.On cassandra-4.1
 [source,shell]
 ----
 git merge cassandra-4.0 -s ours --log
@@ -158,7 +158,7 @@ git apply -3 12345-4.1.patch
 ant realclean && ant jar # rebuild to make sure code compiles
 git commit --amend # this will squash the 4.1 applied patch into the forward merge commit
 ----
-*On cassandra-5.0*:::
+.On cassandra-5.0
 [source,shell]
 ----
 git merge cassandra-4.1 -s ours --log
@@ -166,7 +166,7 @@ git apply -3 12345-5.0.patch
 ant realclean && ant jar check # rebuild to make sure code compiles
 git commit --amend # this will squash the 5.0 applied patch into the forward merge commit
 ----
-*On cassandra-6.0*:::
+.On cassandra-6.0
 [source,shell]
 ----
 git merge cassandra-5.0 -s ours --log
@@ -174,7 +174,7 @@ git apply -3 12345-trunk.patch
 ant realclean && ant jar check # rebuild to make sure code compiles
 git commit --amend # this will squash the trunk applied patch into the forward merge commit
 ----
-*On trunk*:::
+.On trunk
 [source,shell]
 ----
 git merge cassandra-6.0 -s ours --log
@@ -182,7 +182,7 @@ git apply -3 12345-trunk.patch
 ant realclean && ant jar check # rebuild to make sure code compiles
 git commit --amend # this will squash the trunk applied patch into the forward merge commit
 ----
-*To Push*:::
+.To Push
 [source,shell]
 ----
 git push origin cassandra-4.0 cassandra-4.1 cassandra-5.0 cassandra-6.0 trunk --atomic -n # dryrun check

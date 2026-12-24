@@ -1,2 +1,48 @@
-{{> footer-content}}
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <a href="{{{siteRootPath}}}/_/index.html" class="brand-name">Apache Cassandra<sup>®</sup></a>
+        <p>An open source project of<br><a href="https://www.apache.org/">The Apache Software Foundation</a>.</p>
+        <a class="text-link" href="https://github.com/apache/cassandra">GitHub {{{icon 'external'}}}</a>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <a href="{{{siteRootPath}}}/_/quickstart.html">Quickstart</a>
+        <a href="{{{siteRootPath}}}/_/cassandra-basics.html">Cassandra Basics</a>
+        <a href="{{{siteRootPath}}}/doc/latest/index.html">Documentation</a>
+        <a href="{{{siteRootPath}}}/_/download.html">Download</a>
+        <a href="{{{siteRootPath}}}/_/ecosystem.html">Ecosystem</a>
+        <a href="{{{siteRootPath}}}/_/third-party.html">Third-party projects</a>
+        <a href="{{{siteRootPath}}}/_/sitemap.html">Site map</a>
+      </div>
+      <div>
+        <h2>Community</h2>
+        <a href="{{{siteRootPath}}}/_/community.html">Community home</a>
+        <a href="{{{siteRootPath}}}/_/community.html#discussions">Discussions</a>
+        <a href="{{{siteRootPath}}}/_/community.html#how-to-contribute">Contribute</a>
+        <a href="{{{siteRootPath}}}/_/development/index.html">Developer guide</a>
+        <a href="{{{siteRootPath}}}/_/docdev/index.html">Write documentation</a>
+        <a href="{{{siteRootPath}}}/_/events.html">Events</a>
+      </div>
+      <div>
+        <h2>Learn</h2>
+        <a href="{{{siteRootPath}}}/_/case-studies.html">Case studies</a>
+        <a href="{{{siteRootPath}}}/_/resources.html">Resources</a>
+        <a href="{{{siteRootPath}}}/_/blog.html">Blog</a>
+        <a href="https://bsky.app/profile/cassandra.apache.org">Bluesky</a>
+        <a href="https://www.linkedin.com/company/apache-cassandra/">LinkedIn</a>
+        <a href="https://www.youtube.com/c/PlanetCassandra">YouTube</a>
+      </div>
+      <div>
+        <h2>Apache</h2>
+        {{> foundation-links}}
+      </div>
+    </div>
+    <p class="legal">Copyright © 2009–{{year}} The Apache Software Foundation. Licensed under the
+      <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License, Version 2.0</a>.<br>
+      Apache, Apache Cassandra, Cassandra, the Apache logo and the Cassandra logo are registered trademarks
+      or trademarks of The Apache Software Foundation. Other names and logos are trademarks of their respective owners.</p>
+  </div>
+</footer>
 {{> footer-scripts}}

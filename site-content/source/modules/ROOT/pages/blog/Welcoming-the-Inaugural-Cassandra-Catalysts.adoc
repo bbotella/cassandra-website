@@ -7,7 +7,6 @@
 :keywords: 
 
 
-[discrete]
 image:catalyst-announcement.jpg[Cassandra Summit Catalyst Program Annoucement]
 
 We recently launched the xref:cassandra-catalyst-program.adoc[Cassandra Catalyst Program], a new initiative that aims to recognize individuals who invest in the growth of the Apache Cassandra community by enthusiastically sharing their expertise, encouraging participation, and creating a welcoming environment. We are very excited that last week, at our annual Cassandra Summit, we were able to announce the inaugural group of Catalysts! 

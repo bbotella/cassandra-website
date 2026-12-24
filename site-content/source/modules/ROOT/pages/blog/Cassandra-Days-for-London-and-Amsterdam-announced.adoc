@@ -19,7 +19,7 @@ Cassandra Days focus on the open source Apache Cassandra project and the communi
 
 These events are an opportunity for Apache Cassandra users, enthusiasts, and community members to share their experiences working with Cassandra daily, hear talks and participate in workshops for NoSQL beginners & experts.
 
-=== Event Information
+== Event Information
 
 Cassandra Day London & Cassandra Day Amsterdam will take place in-person and will span a whole day, with *hands-on workshops* (Fundamentals; Data Modeling & App Development) in the morning and *a keynote & tech talks* in the afternoon.
 
@@ -30,7 +30,7 @@ For more information (such as venue, agenda, time table) head over to the regist
 
 There will be talks for both beginners and experts from 3 pm, and Mick Semb Wever from the Apache Cassandra PMC will present on _The Future of Apache Cassandra_. The day will end with a social meetup for food & drink, quizzes, and, of course, prizes!
 
-=== Call for Papers {amp} More Details
+== Call for Papers {amp} More Details
 
 There’s still time to submit a talk, and the call for papers is open to everyone to participate. Share your Cassandra knowledge and https://dtsx.io/cdays-cfp[submit a paper today^].
 
