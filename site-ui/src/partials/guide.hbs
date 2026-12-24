@@ -10,7 +10,7 @@
   <article class="doc prose" id="docs-content">
     <h1>{{#if page.title}}{{{page.title}}}{{else}}{{or page.description page.relativeSrcPath}}{{/if}}</h1>
     {{> labels}}
-    {{{page.contents}}}
+    {{{guide-images page.contents}}}
     <nav class="pagination source-links" aria-label="Page navigation">
       {{#if page.previous.url}}
         <a href="{{relativize page.previous.url}}">{{{icon 'prev'}}} {{{page.previous.content}}}</a>
