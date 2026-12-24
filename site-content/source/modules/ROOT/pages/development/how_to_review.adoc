@@ -1,6 +1,7 @@
+= Review Checklist
 :page-layout: basic
-
-== Review Checklist
+:page-heading-id: review-checklist
+:leveloffset: -1
 
 When reviewing tickets in Apache JIRA, the following items should be
 covered as part of the review process:

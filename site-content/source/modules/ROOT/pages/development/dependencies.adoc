@@ -1,6 +1,7 @@
+= Dependency Management
 :page-layout: basic
-
-== Dependency Management
+:page-heading-id: dependency-management
+:leveloffset: -1
 
 New dependencies should not be included without community consensus first being
 obtained via a `[DISCUSS]` thread on the dev@cassandra.apache.org mailing list.
