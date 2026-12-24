@@ -14,22 +14,22 @@ Apache Cassandra is a widely used open-source NoSQL database known for its abili
 
 Cassandra 5.0 introduces new Memtable and SSTable Index implementations for Apache Cassandra which is based on tries (also called prefix trees) and byte-comparable representations of database keys. These features improve upon Cassandra’s performance of modification operations and performance of data lookup (reads) as well as the size of the structure for a given amount of data. Cassandra’s new Trie Memtables and Trie-Indexed SSTables also help reduce garbage collection and general memory management overhead, which is a critical function for large enterprises managing data at scale. 
 
-=== Understanding Apache Cassandra's Data Model
+== Understanding Apache Cassandra's Data Model
 
 Before diving into https://cwiki.apache.org/confluence/x/kYuqCw[Trie Memtables^] and https://cwiki.apache.org/confluence/x/1Y0ODg[Trie-Indexed SSTables^], it's essential to understand Cassandra's data model. Cassandra is designed to store data in a distributed, fault-tolerant manner. Data is partitioned into clusters and replicated across nodes to ensure high availability and reliability. It's particularly suited for write-intensive workloads and offers tunable consistency levels.
 
-=== The Need for Efficient Data Storage and Retrieval
+== The Need for Efficient Data Storage and Retrieval
 
 Efficient data storage and retrieval are essential for any database system, and Apache Cassandra is no exception. To improve read performance, Cassandra uses various techniques, one of which is the Trie Memtables and Trie-Indexed SSTables storage format. These structures optimize data access and improve read and write performance.
 
-=== Trie Memtables 
+== Trie Memtables
 
 * **In-Memory Data Structures**: Memtables are a type of in-memory data structure that serves as a staging area for recently updated data. When data is written to Cassandra, it is first stored in Memtables before being flushed to on-disk storage.
 * **Trie-organized**: Trie Memtables use a data structure called a trie to organize data. This makes them very efficient at modifying and querying data, as well as more compact in memory. This results in higher write throughput, lower latency for accessing recently-written data, while fitting more of it.
 * **Garbage-collection-friendly**: Trie Memtables have internal memory management mechanisms, which drastically reduce the amount of work needed for garbage collection, reducing GC-inflicted pauses and higher-percentile latencies.
 * **Reduces Write Amplification**: Memtables reduce write amplification, a common problem in database systems, by buffering and organizing writes until they fill up their allocated memory. By accepting up to 30% more data for the same memory allocation, Trie Memtables reduce write amplification further.
 
-=== Trie-Indexed SSTables
+== Trie-Indexed SSTables
 
 * **Persistent Data Structure**: SSTables, or Sorted String Tables, are used for on-disk storage in Apache Cassandra. They provide a compact and efficient way to store immutable sets of data.
 * **Log-Structured Storage**: SSTables are the building blocks of Cassandra’s log-structured storage, which means that data is only appended to files, not updated or overwritten. When data changes, a new SSTable is created, and old data remains intact. This benefits from the advantages of sequential disk access and makes it possible to use efficient immutable data structures.  
@@ -37,13 +37,13 @@ Efficient data storage and retrieval are essential for any database system, and 
 * **Efficient row index**: Trie-Indexed SSTables implement an efficient row index that can properly handle very large numbers of rows per partition.
 * **Disk Friendly Layout**: Trie-Indexed SSTables organize their indexing structure in disk pages, taking advantage of the typical granularity of disk accesses and caching to achieve significantly better access performance. They are built with modern solid-state storage in mind, and are fast enough to take full advantage of the fastest available types of storage.
 
-=== Benefits of Trie Memtables and Trie-Indexed SSTables
+== Benefits of Trie Memtables and Trie-Indexed SSTables
 
 * **Improved Write and Read Performance**: Trie Memtables and Trie-indexed SSTables work in tandem to reduce write amplification, enhance read performance and reduce garbage collection overheads. This results in lower latencies for both write and read operations.
 * **Reduced Storage Overhead**: The compact storage format of Trie-Indexed SSTables reduces storage overhead, which is crucial when dealing with large datasets.
 * **Scalability**: Cassandra's architecture allows for easy horizontal scalability, and the efficiency of Trie Memtables and SSTables further supports this scalability by reducing the performance bottlenecks.
 
-=== Giving it a try
+== Giving it a try
 
 If you want to use this in your environment, in addition to using 5.0 there you will have to enable the feature explicitly. This is accomplished in both a `cassandra.yaml` configuration and specified per-table as a parameter. You can get all the details and options https://github.com/apache/cassandra/blob/cassandra-5.0/src/java/org/apache/cassandra/db/memtable/Memtable_API.md[here^] and https://github.com/apache/cassandra/blob/cassandra-5.0/src/java/org/apache/cassandra/io/sstable/SSTable_API.md[here^].  
 

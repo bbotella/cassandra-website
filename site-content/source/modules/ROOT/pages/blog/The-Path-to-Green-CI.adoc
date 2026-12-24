@@ -13,7 +13,7 @@ image::blog/the-path-to-green-ci-unsplash-hasan-almasi.jpg[the path to Green CI]
 
 As we approach the Cassandra 4.1 GA release, it’s a great time to stop and reflect on some of our development history, the past year since we released 4.0, and where we’re headed in the future. In this blog post, we’re going to limit our focus to testing Cassandra as that’s been a huge focus in the 4.0+ time frame.
 
-=== The Numbers
+== The Numbers
 
 But don’t just take my word for it - let’s start with some numbers! We’re going to use “lines of code” (LoC) as a loose proxy for “where we’re spending our time”. This is definitely a fraught metric, but as _one_ way of viewing things it paints a pretty interesting picture, consistent with many of our intuitions.
 
@@ -26,7 +26,7 @@ Below is a list for our past three major releases and how much raw code exists i
 
 [%header,cols=3*]
 |===
-|&nbsp; |Lines &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; |% total
+|Code area |Lines |% total
 |src|181,871|57.51%
 |junit|100,284|31.71%
 |jdtest|9,225|2.92%
@@ -39,7 +39,7 @@ Below is a list for our past three major releases and how much raw code exists i
 
 [%header,cols=4*]
 |===
-|&nbsp; |Lines |% total |% change since 3.0
+|Code area |Lines |% total |% change since 3.0
 |src|261,825|52.83%|143.96%
 |junit|172,672|34.84%|172.18%
 |jdtest|21,769|4.39%|235.98%
@@ -52,7 +52,7 @@ Below is a list for our past three major releases and how much raw code exists i
 
 [%header,cols=4*]
 |===
-|&nbsp; |Lines |% total|% change since 4.0
+|Code area |Lines |% total|% change since 4.0
 |src|297,685|52.58%|113.70%
 |junit|197,231|34.84%|114.22%
 |jdtest|31,306|5.53%|143.81%
@@ -67,9 +67,9 @@ We can also infer that our new code addition to the database has _accelerated_ i
 
 So what does all this mean for us working on and depending on the project? It means that with the release of 4.1, _we have 10% more code just *unit* testing the database than we had in the entire database in 3.0_. It means that new development on Cassandra is accelerating. It also means we’re constantly moving the goalposts on what’s required to keep https://ci-cassandra.apache.org/[Green (passing) CI (continuous integration)^].
 
-=== Keeping it Green
+== Keeping it Green
 
-We all know Cassandra is an incredibly complex piece of software. The power to scale up linearly to petabytes of data on hundreds of machines, with zero downtime, in a masterless single logical cluster, where machines can drop out and in, link:/doc/latest/cassandra/operating/hints.adoc[hint], link:/doc/latest/cassandra/operating/read_repair.adoc[heal], and link:/doc/latest/cassandra/operating/repair.adoc[repair] simply cannot be implemented without a significant amount of code, infrastructure, and testing to ensure it works as expected. Further, as we support hot upgrades with zero downtime between versions with mixed version clusters running, we have a strong commitment to backwards compatibility in the mix.
+We all know Cassandra is an incredibly complex piece of software. The power to scale up linearly to petabytes of data on hundreds of machines, with zero downtime, in a masterless single logical cluster, where machines can drop out and in, link:/doc/latest/cassandra/managing/operating/hints.html[hint], link:/doc/latest/cassandra/managing/operating/read_repair.html[heal], and link:/doc/latest/cassandra/managing/operating/repair.html[repair] simply cannot be implemented without a significant amount of code, infrastructure, and testing to ensure it works as expected. Further, as we support hot upgrades with zero downtime between versions with mixed version clusters running, we have a strong commitment to backwards compatibility in the mix.
 
 One of our struggles over time has been the software and hardware complexity required to keep our testing infrastructure “clean”, or green, on an ongoing basis. Balancing runtime, resourcing, and cost with a system as complex as Cassandra is a fixed challenge to begin with and is only growing over time as we’ve seen above.
 
@@ -79,7 +79,7 @@ We always drive down to stable 0 test failures at a GA release, however what we 
 
 Burning down less than 20 flaky tests to get our release out between freeze and our goal for release, an eight-week window, is quite doable, so why not just continue to float along with a low number of test failures? Well, it gets more complicated when we look at _where_ we run our tests.
 
-=== Circle vs. Jenkins
+== Circle vs. Jenkins
 
 As xref:/development/testing.adoc[we outline in our contributor guide on testing], tests can both be run on https://ci-cassandra.apache.org/[Apache Jenkins infrastructure^] or on https://github.com/apache/cassandra/tree/cassandra-4.1/.circleci[CircleCI^]. The primary difference between these two systems are runtime, cost, and resources allocated to each individual test. While some contributors have access to paid CircleCI accounts that allow them to dedicate more resources to their test runs and shorten feedback loops, this is an open source volunteer project and our canonical CI is the Apache Jenkins infrastructure.
 
@@ -89,7 +89,7 @@ https://cwiki.apache.org/confluence/x/1AorCQ[Currently we accept both a Green ru
 
 Another challenge we face is that it can be challenging to author tests in Cassandra that have deterministic results in the face of scheduling pressures. Given the long legacy of our project (which dates back to 2008), we have quite a bit of static state without existing stub implementations for testing, meaning many of our unit tests spin up state in other areas of the database, write files to disk, and otherwise mutate state in adjacent subsystems. https://github.com/apache/cassandra/blob/cassandra-4.1/.circleci/generate.sh#L41-L49[What this translates into is the need to run new tests 100 times on CI infrastructure before committing them, a practice we haven’t yet enshrined into our process^].
 
-=== Testing Complex Systems is Itself Complex
+== Testing Complex Systems is Itself Complex
 
 The Cassandra testing ecosystem consists of a variety of different suites targeting different subsystems and operations in the database. From a high level, a look at the https://ci-cassandra.apache.org/job/Cassandra-trunk/[top level testing pipelines of the project^] shows standouts like testing with https://issues.apache.org/jira/browse/CASSANDRA-6809[compression^], with https://issues.apache.org/jira/browse/CASSANDRA-8844[change-data-capture^] enabled, during upgrades, both unit vs. distributed, etc. We have a https://ci-cassandra.apache.org/computer/[cluster of machines dedicated^] to testing Cassandra and tending to their needs is a significant task, all of which are https://github.com/apache/cassandra-builds/blob/trunk/ASF-jenkins-agents.md#current-agents[donated by different participants^] within the Apache Cassandra ecosystem.
 
@@ -101,7 +101,7 @@ We have a few ideas for ways to reduce the total processing burden of our tests;
 
 Lastly, we have a Jenkins to JIRA integration script drafted that would auto update tickets with the results of the CI runs on ASF Jenkins infrastructure with the results of their build in https://issues.apache.org/jira/browse/CASSANDRA-17277?focusedCommentId=17493385&page=com.atlassian.jira.plugin.system.issuetabpanels%3Acomment-tabpanel#comment-17493385[CASSANDRA-17277^]. This is necessary as we have two paths for code to get certified for inclusion (circle or ASF Jenkins) with the former being more heavily resourced than the latter, but the latter being our gatekeeper.
 
-=== The Future of Testing in Cassandra
+== The Future of Testing in Cassandra
 
 As we head into the verification cycle for Cassandra 4.1 we’re going to be using https://cwiki.apache.org/confluence/x/tQzjBw[the same Release Lifecycle definitions^] we ratified back in 2019. Of note, we won’t transition from alpha to beta without green tests: _“No flaky tests - All tests (Unit Tests and DTests) should pass consistently. A failing test, upon analyzing the root cause of failure, may be “ignored in exceptional cases”, if appropriate, for the release, after discussion in the dev mailing list.”_
  

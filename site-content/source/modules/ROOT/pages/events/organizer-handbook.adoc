@@ -5,7 +5,7 @@
 
 Organising events for your local Apache Cassandra® meetup is a rewarding experience and a great way of giving back to your local community while enhancing your own learning. Anyone can organise local Cassandra events so long as they are familiar with using Cassandra and follow these guidelines.
 
-=== The Prime Directive
+== The Prime Directive
 
 The overarching principle that informs these guidelines is simple: **Community events are all about the Cassandra community**. This is our Prime Directive.
 
@@ -20,23 +20,23 @@ Three key guidelines emerge from this Prime Directive:
 . Local meetup groups allow events to be organised by any reliable/trusted member of the community.
 * _Example: If someone in the community expresses an interest in organising events, they should be encouraged and empowered to do so._
 
-=== Become an Organiser
+== Become an Organiser
 
 Any community member can organise events for their local Cassandra meetup. Organisers need to have some familiarity with Apache Cassandra, and they need to agree to the guidelines and expectations outlined below. Anyone interested in starting a new local Cassandra meetup group must fill in https://docs.google.com/forms/d/e/1FAIpQLSfFN7n6RI6Oy4CzLD7MpoHatjzeZX-8tEVVeI3ilLyNAHOp3A/viewform[the application form^]. If you are already a member of a local Cassandra meetup group and would like to get involved as an organiser, talk to the current organisers, and they will gladly accept your assistance. Organising team members cannot all be from the same company (see the _Building an Organising Team section below_).
 
 Once your meetup group is live, we will add your group to the Cassandra meetup directory. See the Promoting Events section below for more information about promoting individual events.
 
-=== Organising Cassandra Events in an External Group
+== Organising Cassandra Events in an External Group
 
 If you are an organiser for another meetup group that isn’t exclusively about Cassandra but you are facilitating Cassandra-focused topics, then we would still love to promote your events to the Cassandra community. You can submit event details via https://docs.google.com/forms/d/e/1FAIpQLSeKY6FG27OlcF2jsUxs0-JyxtWWpYOTZnq7-78ZCTzgw-sVgg/viewform[this form^], and we will add them to the central events calendar.
 
-=== Building an Organising Team
+== Building an Organising Team
 
 A diverse organising team is important for building a diverse and inclusive community; it also helps distribute the work of organising amongst more people. Remember the Prime Directive - Cassandra events are organised for the benefit of the community and not a single person or organisation.
 
 You can find additional organisers for your team in the #cassandra, #cassandra-events, and #cassandra-dev https://the-asf.slack.com/ssb/redirect[ASF slack^] channels, as well as the in Planet Cassandra Discord, by posting on social media, or by asking people you know who are interested in Apache Cassandra.
 
-=== Promoting Events
+== Promoting Events
 
 It is strongly recommended that you finalise your event details (date, venue, speakers, etc.) at least one month before the event. The earlier you can start promoting your event, the better, so it’s best to get those details finalised well in advance.
 
@@ -44,7 +44,7 @@ You can use any platform you like for your group’s local events. If the platfo
 
 Once your event is published on your platform of choice, submit the details via https://docs.google.com/forms/d/e/1FAIpQLSeKY6FG27OlcF2jsUxs0-JyxtWWpYOTZnq7-78ZCTzgw-sVgg/viewform[this form^] to be added to the central Cassandra calendar. If the platform allows for automated posting, then we will look into enabling that so you don’t need to submit each event individually.
 
-=== Selecting Speakers
+== Selecting Speakers
 
 Anyone can apply to speak at a local Cassandra event. Organisers can publish a formal Call For Papers (CFP) or just make sure the community knows they can reach out to apply at any time. Speakers and topics can be anything relevant to the local community, and organisers can select what they like, so long as it is in the best interests of the community.
 
@@ -61,7 +61,7 @@ Here are some things to consider when selecting speakers and topics:
 * Sessions can be presented in any format that is relevant or useful for the topic - we encourage you to be creative and mix up your event formats.
 * Slides must use a plain Cassandra deck that doesn’t include excessive vendor info and branding - if you aren’t sure whether slides are appropriate, please contact Planet Cassandra staff to ask about it.
 
-=== Finding Sponsors
+== Finding Sponsors
 
 If you need a sponsor for your events, any company can come on board as a sponsor for your local Cassandra meetup; however, it is best to select sponsors that offer relevant products or services to Cassandra community members. Sponsors can come on board to cover any financial costs related to your events - venue hire, refreshments, etc. - or they can provide material sponsorship - venue, workshop materials, etc.
 
@@ -77,7 +77,7 @@ Organisers can be creative with the benefits they provide to sponsors, but pleas
 * Speaking spots are not provided to sponsors in return for their sponsorship under any circumstances.
 * A list of attendee names or contact details may not be given to sponsors (or anyone else) - aggregate demographic data is fine to share, but specific details about attendees are not.
 
-=== Finding a Venue
+== Finding a Venue
 
 Organisers can use any venue that is appropriate for the event and the people attending it. Here are some things to consider when selecting a venue:
 
@@ -85,11 +85,11 @@ Organisers can use any venue that is appropriate for the event and the people at
 * The venue should be able to accommodate the number of expected attendees with seating for everyone, as well as include any features that are required for the format of the event (e.g. desks/tables for workshops that require attendees to use their laptops)
 * Avoid venues that could be potentially problematic for some attendees - this could include political or religious venues.
 
-=== Running Online Events
+== Running Online Events
 
 Organisers may choose to run online events. The same guidelines apply to online events as to in-person ones. When selecting a platform to use for online events, ensure you select a platform that has adequate accessibility features for all attendees, as well as any features that the event format requires.
 
-=== Producing Swag
+== Producing Swag
 
 You may produce event or community-related swag for community members, provided it adheres to the https://www.apache.org/foundation/marks/[ASF Trademark Policy^]. You can check with the Apache Cassandra PMC to ensure compliance. This applies to all event materials, e.g. social graphics, flyers, banners, etc. Here are some guidelines to help organisers make good choices:
 
@@ -97,7 +97,7 @@ You may produce event or community-related swag for community members, provided 
 * If you are producing t-shirts as swag, make sure to select a vendor that provides shirts in fitted and straight cuts from size XS to 5XL - this ensures that you will be able to cater to all members of the community.
 * Also, if you are producing t-shirts, experience has shown that people generally don’t want to continue wearing shirts that are covered in sponsor logos. It is better to stick to designs related to Cassandra or the community.
 
-=== Recording Content
+== Recording Content
 
 Organisers are encouraged to record sessions at their local Cassandra meetups and publish the recordings online, either as audio or video (or both). All recorded content is licensed under the https://creativecommons.org/licenses/by-sa/4.0/[Creative Commons Attribution-ShareAlike 4.0 License^] - in practice, this means that anyone can redistribute the content, provided they provide attribution to the Cassandra community, use the same licence (and link to it), and indicate any changes they may have made.
 

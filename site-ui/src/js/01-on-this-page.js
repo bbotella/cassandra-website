@@ -1,94 +1,47 @@
+/* eslint-env browser */
+
 ;(function () {
   'use strict'
-
-  var sidebar = document.querySelector('aside.toc.sidebar')
-  if (!sidebar) return
-  var doc
-  var headings
-  if (
-    document.querySelector('.body.-toc') ||
-    !(headings = find('h1[id].sect0, .sect1 > h2[id]', (doc = document.querySelector('article.doc')))).length
-  ) {
-    sidebar.parentNode.removeChild(sidebar)
-    return
-  }
-  var lastActiveFragment
-  var links = {}
-  var menu
-
-  var list = headings.reduce(function (accum, heading) {
-    var link = toArray(heading.childNodes).reduce(function (target, child) {
-      if (child.nodeName !== 'A') target.appendChild(child.cloneNode(true))
-      return target
-    }, document.createElement('a'))
-    links[(link.href = '#' + heading.id)] = link
-    var listItem = document.createElement('li')
-    listItem.appendChild(link)
-    accum.appendChild(listItem)
-    return accum
-  }, document.createElement('ul'))
-
-  if (!(menu = sidebar && sidebar.querySelector('.toc-menu'))) {
-    menu = document.createElement('div')
-    menu.className = 'toc-menu'
-  }
-
-  var title = document.createElement('h3')
-  title.textContent = 'On This Page'
-  menu.appendChild(title)
-  menu.appendChild(list)
-
-  if (sidebar) {
-    window.addEventListener('load', function () {
-      onScroll()
-      window.addEventListener('scroll', onScroll)
-    })
-  }
-
-  var startOfContent = doc.querySelector('h1.page ~ :not(.labels)')
-  if (startOfContent) {
-    var embeddedToc = document.createElement('aside')
-    embeddedToc.className = 'toc embedded'
-    embeddedToc.appendChild(menu.cloneNode(true))
-    doc.insertBefore(embeddedToc, startOfContent)
-  }
-
-  function onScroll () {
-    // NOTE doc.parentNode.offsetTop ~= doc.parentNode.getBoundingClientRect().top + window.pageYOffset
-    //var targetPosition = doc.parentNode.offsetTop
-    // NOTE no need to compensate wheen using spacer above [id] elements
-    var targetPosition = 0
-    var activeFragment
-    headings.some(function (heading) {
-      if (Math.floor(heading.getBoundingClientRect().top) <= targetPosition) {
-        activeFragment = '#' + heading.id
-      } else {
-        return true
-      }
-    })
-    if (activeFragment) {
-      if (activeFragment !== lastActiveFragment) {
-        if (lastActiveFragment) {
-          links[lastActiveFragment].classList.remove('is-active')
-        }
-        var activeLink = links[activeFragment]
-        activeLink.classList.add('is-active')
-        if (menu.scrollHeight > menu.offsetHeight) {
-          menu.scrollTop = Math.max(0, activeLink.offsetTop + activeLink.offsetHeight - menu.offsetHeight)
-        }
-        lastActiveFragment = activeFragment
-      }
-    } else if (lastActiveFragment) {
-      links[lastActiveFragment].classList.remove('is-active')
-      lastActiveFragment = undefined
+  document.querySelectorAll('details.contents').forEach(function (contents) {
+    var breakpoint = contents.closest('.manual .outline') ? 1190 : 780
+    var small = window.matchMedia('(max-width: ' + breakpoint + 'px)')
+    var adapt = function () {
+      contents.open = !small.matches
     }
+    adapt()
+    small.addEventListener('change', adapt)
+    contents.addEventListener('click', function (event) {
+      if (small.matches && event.target.closest('a')) contents.open = false
+    })
+  })
+  var outline = document.querySelector('.outline')
+  if (!outline) return
+  var container = outline.parentElement
+  var article = container.querySelector('.prose')
+  var manual = container.classList.contains('manual')
+  var menu = outline.querySelector('nav')
+  var selector = manual ? 'h2[id], h3[id]' : article.querySelector('h2') ? 'h2' : 'h3'
+  if (document.body.classList.contains('downloads')) {
+    selector = 'h2, #installation-from-debian-packages, #installation-from-rpm-packages'
   }
-
-  function find (selector, from) {
-    return toArray((from || document).querySelectorAll(selector))
+  var sections = article.querySelectorAll(selector)
+  if (sections.length < 2 || (!manual && sections.length > 30)) return
+  sections.forEach(function (section, idx) {
+    var link = document.createElement('a')
+    if (!section.id) section.id = 'topic-' + (idx + 1)
+    link.href = '#' + section.id
+    link.textContent = section.textContent.trim()
+    if (manual && section.tagName === 'H3') link.className = 'subsection'
+    menu.append(link)
+  })
+  outline.hidden = false
+  container.classList.add(manual ? 'with-outline' : 'with-nav')
+  function update () {
+    menu.querySelectorAll('a').forEach(function (link) {
+      if (link.hash === window.location.hash) link.setAttribute('aria-current', 'location')
+      else link.removeAttribute('aria-current')
+    })
   }
-
-  function toArray (collection) {
-    return [].slice.call(collection)
-  }
+  window.addEventListener('hashchange', update)
+  update()
 })()

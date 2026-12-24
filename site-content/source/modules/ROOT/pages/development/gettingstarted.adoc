@@ -1,6 +1,7 @@
+= Getting Started
 :page-layout: basic
-
-== Getting Started
+:page-heading-id: getting-started
+:leveloffset: -1
 
 === Initial Contributions
 

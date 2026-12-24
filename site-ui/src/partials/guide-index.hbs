@@ -1,0 +1,77 @@
+<article class="doc documentation" id="docs-content">
+  <div class="page-head">
+    <div class="wrap">
+      <div class="crumb">
+        <a href="{{{siteRootPath}}}/_/index.html">Home</a> {{{icon 'next'}}} Documentation · {{page.displayVersion}}
+      </div>
+      <h1>Apache Cassandra<sup>®</sup> documentation</h1>
+      {{#if (eq page.version '6.0')}}
+        <p>These guides describe work in progress. Features and configuration may change before general availability.</p>
+      {{else if (eq page.version '5.0')}}
+        <p>Guides and reference for the current stable series.</p>
+      {{else}}
+        <p>Guides and reference for Apache Cassandra {{page.displayVersion}}.</p>
+      {{/if}}
+      {{> nav-explore}}
+    </div>
+  </div>
+  <div class="wrap block">
+    {{#if (eq page.version '6.0')}}
+      <section class="preview-program">
+        <h2>Explore the work on 6.0</h2>
+        <p>Explore distributed transactions with Accord, learn how to define constraints, or see what the community presented in Glasgow.</p>
+        <div class="guide-teasers">
+          {{> guide-link teaser=true target="cassandra:architecture/accord.adoc" label="How Accord works"}}
+          {{> guide-link teaser=true target="cassandra:developing/cql/transactions.adoc" label="Transactions in CQL"}}
+          {{> guide-link teaser=true target="cassandra:developing/cql/constraints.adoc" label="Constraints"}}
+          <a class="text-link" href="{{{siteRootPath}}}/_/events/20261011-community-over-code-glasgow.html">2026 conference sessions {{{icon 'arrow'}}}</a>
+        </div>
+      </section>
+    {{/if}}
+    {{#if (or (eq page.version '5.0') (eq page.version '6.0'))}}
+      <div class="guide-links">
+        <section>
+          {{{icon 'book'}}}
+          <h2>Understand the database</h2>
+          {{> guide-link target="cassandra:getting-started/index.adoc" label="Getting started"}}
+          {{> guide-link target="cassandra:overview/index.adoc" label="Overview"}}
+          {{> guide-link target="cassandra:architecture/index.adoc" label="Architecture"}}
+          {{> guide-link target="cassandra:new/index.adoc" label="New features"}}
+          {{> guide-link target="cassandra:overview/faq/index.adoc" label="Frequently asked questions"}}
+        </section>
+        <section>
+          {{{icon 'code'}}}
+          <h2>Develop applications</h2>
+          {{> guide-link target="cassandra:developing/data-modeling/index.adoc" label="Data modeling"}}
+          {{> guide-link target="cassandra:developing/cql/index.adoc" label="Cassandra Query Language (CQL)"}}
+          {{> guide-link target="cassandra:vector-search/overview.adoc" label="Vector search"}}
+          {{> guide-link target="cassandra:reference/native-protocol.adoc" label="Native protocols"}}
+          {{> guide-link target="cassandra:integrating/plugins/index.adoc" label="Plug-ins"}}
+        </section>
+        <section>
+          {{{icon 'tuning'}}}
+          <h2>Operate a cluster</h2>
+          {{> guide-link target="cassandra:getting-started/configuring.adoc" label="Configuring"}}
+          {{> guide-link target="cassandra:managing/operating/index.adoc" label="Operating"}}
+          {{> guide-link target="cassandra:managing/tools/index.adoc" label="Tools"}}
+          {{> guide-link target="cassandra:troubleshooting/index.adoc" label="Troubleshooting"}}
+          {{> guide-link target="cassandra:reference/index.adoc" label="Reference"}}
+        </section>
+      </div>
+      <details class="directory original-index">
+        <summary>Full documentation index {{{icon 'expand'}}}</summary>
+        <div class="prose">{{{page.contents}}}</div>
+      </details>
+    {{else}}
+      <div class="prose">{{{page.contents}}}</div>
+    {{/if}}
+    <section class="help">
+      <h2>Help and contributions</h2>
+      <a href="{{{siteRootPath}}}/_/community.html#discussions">Ask the community</a>
+      <a href="{{{siteRootPath}}}/_/community.html#reporting-bugs">Report a bug</a>
+      <a href="{{{siteRootPath}}}/_/development/index.html">Contribute code</a>
+      <a href="{{{siteRootPath}}}/_/docdev/index.html">Contribute to the docs</a>
+      <a href="{{{siteRootPath}}}/_/download.html">Download</a>
+    </section>
+  </div>
+</article>

@@ -13,7 +13,7 @@ image::blog/can-apache-cassandra-take-my-pem-keys-unsplash-tim-evans.jpg[lockbox
 
 This article discusses how to configure Apache Cassandra 4.1 and beyond to use your PEM-encoded security credentials like your private key, corresponding certificate chain, and trusted CA certificates.
 
-=== What is PEM?
+== What is PEM?
 
 PEM stands for https://en.wikipedia.org/wiki/Privacy-Enhanced_Mail[**P**rivacy **E**nhanced **M**ail^]. It is a popular data-formatting standard for your cryptographic keys, certificates, and other data. Being a text-based encoding standard, PEM makes it easier to https://datatracker.ietf.org/doc/html/rfc7468#page-12[transport, transfer, and even edit the data with simple text editors^]. It is easy to copy and paste and combine different PEM encoded artifacts (for example: build a certificate chain and combine with corresponding private key) to create new ones.
 
@@ -67,19 +67,19 @@ F10YlqcOmeX1uFmKbdi/XorGlkCoMF3TDx8rmp9DBiB/
 -----END CERTIFICATE-----
 ```
 
-=== Why do we need support for PEM if we have JKS support?
+== Why do we need support for PEM if we have JKS support?
 
 Most Java-based systems allow storing/reading security credentials in/from https://en.wikipedia.org/wiki/Java_KeyStore[Java Keystore^] using a .jks file extension. You can https://docs.oracle.com/javase/6/docs/technotes/guides/security/jsse/JSSERefGuide.html#CreateKeystore[create your keystore and truststore in JKS format^] using the keytool utility from Java. Apache Cassandra, being Java-based, supports keystore and truststore in JKS format. You can read the link:/doc/4.0/cassandra/configuration/cass_yaml_file.html#server_encryption_options[Apache Cassandra 4.0 documentation] for more details on this.
 
 However, if you have your security credentials already in PEM format and use them in other systems, it would be an operational overhead to https://www.baeldung.com/convert-pem-to-jks[convert from PEM format to JKS^] just for Apache Cassandra. This conversion requires converting security credentials to first https://en.wikipedia.org/wiki/PKCS_12[PKCS#12^] format and then to JKS. The Apache Cassandra community agreed that it should support widely adopted standards like PEM out-of-box with its ‘batteries-included’ philosophy and has worked on delivering this. Apache Cassandra 4.1, targeted to freeze in May 2022 and a release in July 2022, will enable you to do exactly that.
 
-=== Using PEM-encoded security credentials with Apache Cassandra 4.1
+== Using PEM-encoded security credentials with Apache Cassandra 4.1
 
 Apache Cassandra 4.1 introduces a https://issues.apache.org/jira/browse/CASSANDRA-16666[pluggable configuration for customizing the SSL context^] for TLS encryption. It also offers built-in support for PEM-based security credentials. For the PEM-based key material, you can use the built-in class `PEMBasedSSLContextFactory` as the `ssl_context_factory` setting.
 
 You can configure the PEM-based factory with either in-line PEM data or files with the required PEM data, as shown below. Here the PEM encoded private key is expected to be in PKCS#8 format. Just remember the spaces and indentations in the YAML.
 
-==== *Defining PEM keys/certs in-line to the configuration*
+=== *Defining PEM keys/certs in-line to the configuration*
 
 ```
 client/server_encryption_options:
@@ -164,9 +164,9 @@ client/server_encryption_options:
               -----END CERTIFICATE-----
 ```
 
-==== *Defining PEM keys/certs in files*
+=== *Defining PEM keys/certs in files*
 
-===== Configuration
+==== Configuration
 
 ```
 client/server_encryption_options:
@@ -178,7 +178,7 @@ client/server_encryption_options:
     truststore: conf/cassandra_ssl_test.truststore.pem
 ```
 
-===== Keystore file
+==== Keystore file
 
 Location: `conf/cassandra_ssl_test.keystore.pem`
 
@@ -236,7 +236,7 @@ n3MVF9w=
 -----END CERTIFICATE-----
 ```
 
-===== Truststore file
+==== Truststore file
 
 Location: `conf/cassandra_ssl_test.truststore.pem`
 
@@ -265,7 +265,7 @@ n3MVF9w=
 -----END CERTIFICATE-----
 ```
 
-=== Kubernetes and K8s Pod configuration
+== Kubernetes and K8s Pod configuration
 
 If you’re on Kubernetes, we have an https://github.com/apache/cassandra/blob/trunk/examples/ssl-factory/src/org/apache/cassandra/security/KubernetesSecretsPEMSslContextFactory.java[example^] built for that already. Let’s walk through the POD configuration and `cassandra.yaml` configuration considering the example class’s availability. In the `pod.yaml`, below, we are configuring secrets-based environment variables for the PEM private key, including the corresponding certificate chain, private key’s password, and the trusted certificates. Kubernetes secrets-based environment variables provide equivalent in-line PEM content (which we mentioned in the previous section). The last-updated-timestamps for keystore and truststore are mounted as secrets to be able to hot-reload security credentials upon changes to them. You can also use Kubernetes secrets for file-based PEM content, assuming you make appropriate changes in the https://github.com/apache/cassandra/blob/trunk/examples/ssl-factory/src/org/apache/cassandra/security/KubernetesSecretsPEMSslContextFactory.java[example^] code.
 
@@ -314,7 +314,7 @@ spec:
           path: truststore-last-updatedtime
 ```
 
-=== cassandra.yaml configuration
+== cassandra.yaml configuration
 
 In the configuration below, we provide appropriate secret names and paths for the security credentials required by the https://github.com/apache/cassandra/blob/trunk/examples/ssl-factory/src/org/apache/cassandra/security/KubernetesSecretsPEMSslContextFactory.java[example^] class.
 

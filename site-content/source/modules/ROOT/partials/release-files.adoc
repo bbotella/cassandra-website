@@ -1,0 +1,25 @@
+:file-stem: apache-cassandra-{release}
+:mirror: https://www.apache.org/dyn/closer.lua/cassandra/{release}/{file-stem}
+:checks: https://downloads.apache.org/cassandra/{release}/{file-stem}
+
+[subs="attributes"]
+++++
+<div class="artifacts">
+  <div class="archive">
+    <a href="{mirror}-bin.tar.gz" aria-label="Binary archive for Cassandra {release}">Binary</a>
+    <span>
+      <a href="{checks}-bin.tar.gz.asc" aria-label="PGP for Cassandra {release} binary">PGP</a>
+      <a href="{checks}-bin.tar.gz.sha256" aria-label="SHA256 for Cassandra {release} binary">SHA256</a>
+      <a href="{checks}-bin.tar.gz.sha512" aria-label="SHA512 for Cassandra {release} binary">SHA512</a>
+    </span>
+  </div>
+  <div class="archive">
+    <a href="{mirror}-src.tar.gz" aria-label="Source archive for Cassandra {release}">Source</a>
+    <span>
+      <a href="{checks}-src.tar.gz.asc" aria-label="PGP for Cassandra {release} source">PGP</a>
+      <a href="{checks}-src.tar.gz.sha256" aria-label="SHA256 for Cassandra {release} source">SHA256</a>
+      <a href="{checks}-src.tar.gz.sha512" aria-label="SHA512 for Cassandra {release} source">SHA512</a>
+    </span>
+  </div>
+</div>
+++++

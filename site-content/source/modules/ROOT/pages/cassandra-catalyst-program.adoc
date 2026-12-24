@@ -1,6 +1,7 @@
 = Apache Cassandra® Catalyst Program
 :page-layout: basic
 :page-role: cassandra-basics
+:leveloffset: -1
 
 [openblock,image-expand inner inner--narrow py-large cf]
 ----
@@ -298,7 +299,3 @@ Individuals can become Catalysts by applying through an online form where their 
 https://forms.gle/yzXdrUF8bXAmC8677[Nominate or Apply,window=blank]
 
 ----
-
-
-
-

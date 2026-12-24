@@ -1,0 +1,6 @@
+= Site map
+:page-layout: sitemap
+:description: Browse Apache Cassandra project pages, community articles and documentation.
+:noindex:
+
+Browse by section or use the search button to find a page by keyword.

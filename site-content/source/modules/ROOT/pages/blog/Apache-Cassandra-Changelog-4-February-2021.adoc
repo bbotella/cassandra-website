@@ -54,7 +54,7 @@ For the GA of Apache Cassandra 4.0, any claim of support for Python 2 will be dr
 
 The Kubernetes SIG is discussing how to encourage more participation and to structure SIG meetings around updates on Kubernetes and Cassandra. We also intend to invite other projects (like OpenEDS, Prometheus, and others) to discuss how we can make Cassandra and Kubernetes better. As well as updates, the group discussed handling large-scale backups inside Kubernetes and using S3 APIs to store images. https://www.youtube.com/watch?v=X5mEgFquIoo[Watch here,window=_blank].
 
-image::http://img.youtube.com/vi/X5mEgFquIoo/0.jpg[link="http://www.youtube.com/watch?v=X5mEgFquIoo",window=_blank]
+https://www.youtube.com/watch?v=X5mEgFquIoo[Watch the recording on YouTube]
 
 == User Space
 

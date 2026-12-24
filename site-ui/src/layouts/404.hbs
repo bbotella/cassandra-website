@@ -1,13 +1,11 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-{{> head-first}}
-    <title>{{{detag (or page.title 'Page Not Found')}}}{{#with site.title}} | {{this}}{{/with}}</title>
-{{> head-last}}
-  </head>
-  <body class="status-404">
-{{> header}}
-{{> body-404}}
-{{> footer}}
-  </body>
-</html>
+{{#> shell}}
+  <div class="wrap reading">
+    <article class="doc prose">
+      <h1>Page not found</h1>
+      <p>The address may have changed. Try the <a href="{{{siteRootPath}}}/_/sitemap.html">site map</a>
+        or the <a href="{{{siteRootPath}}}/doc/latest/index.html">documentation</a>.</p>
+      {{#if page.contents}}{{{page.contents}}}{{/if}}
+      <a class="text-link" href="{{{siteRootPath}}}/_/index.html">Apache Cassandra home {{{icon 'arrow'}}}</a>
+    </article>
+  </div>
+{{/shell}}

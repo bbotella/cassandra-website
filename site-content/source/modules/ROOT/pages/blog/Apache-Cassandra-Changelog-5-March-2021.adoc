@@ -40,7 +40,7 @@ With 4.0 approaching completion, the idea of a project roadmap is also being htt
 
 The Kubernetes SIG is looking at ways to invite more participants by hosting two meetings to accommodate people in different time zones. https://www.youtube.com/watch?v=rp-0JaptJ3Y[Watch here,window=_blank].
 
-image::http://img.youtube.com/vi/rp-0JaptJ3Y/0.jpg[link="https://www.youtube.com/watch?v=rp-0JaptJ3Y",window=_blank]
+https://www.youtube.com/watch?v=rp-0JaptJ3Y[Watch the recording on YouTube]
 
 A community website dedicated to https://github.com/datastax/cass-operator[cass-operator,window=_blank] is also in development focused on documentation for the operator. Going forward, the Kubernetes SIG is discussing release cadence and looking at six releases a year.
 

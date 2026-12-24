@@ -1,0 +1,52 @@
+[subs="macros"]
+++++
+<section class="wrap block">
+  <div class="section-title">
+    <h2>Community spotlight</h2>
+    xref:blog.adoc[Read the blog,role=text-link]
+  </div>
+++++
+
+Here's what the Cassandra community has been doing to advance the world's premier open source NoSQL database.
+
+++++
+<div class="spotlight">
+<article>
+++++
+
+image::blog/behind-the-scenes-of-an-apache-cassandra-release-unsplash-lajos-szabo.jpg[]
+
+[discrete]
+=== xref:blog/Behind-the-scenes-of-an-Apache-Cassandra-Release.adoc[Behind the scenes of an Apache Cassandra Release]
+
+Formalizing how we balance the need to evolve and provide cutting-edge features with long-term stability. The simple rules we use to decide when to merge and why we’ll be supporting three GA releases going forward, but why we’ve decided to support four releases for the next cycle.
+
+++++
+</article>
+<article>
+++++
+
+image::blog/tighten-security-p1-unsplash.jpg[]
+
+[discrete]
+=== xref:blog/Tightening-Security-for-Apache-Cassandra-Part-1.adoc[Tightening Security for Apache Cassandra: Part 1]
+
+The growth in ecommerce has demanded a greater focus on data security. This is the start of a mini-series by Maulin Vasavada on how to customize SSL/TLS configurations to tighten security in Cassandra 4.0+.
+
+++++
+</article>
+<article>
+++++
+
+image::blog/inside-Cassandra-Marcel-Birkner/image2.png[]
+
+[discrete]
+=== xref:blog/Inside-Cassandra-an-interview-with-Marcel-Birkner-at-Instana.adoc[Inside Cassandra: an interview with Marcel Birkner at Instana]
+
+A new series that we've dubbed "Inside Cassandra" where we interview engineers and devs in the community either about their use of Apache Cassandra to power their businesses or how they contribute to the project. The first installation features an interview with Marcel Birkner, Site Reliability Engineer at Instana, and how they use Apache Cassandra to store and process metric data at scale and benefit from Cassandra’s fault tolerance, and have learned the importance of dog-fooding.
+
+++++
+</article>
+</div>
+</section>
+++++

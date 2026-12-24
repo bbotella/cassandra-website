@@ -8,7 +8,7 @@
 
 Reaper is an open source tool written in Java and built with Dropwizard to schedule and orchestrate repairs of Apache Cassandra clusters. It was originally https://www.slideshare.net/planetcassandra/spotify-automating-cassandra-repairs[designed and open-sourced by Spotify,window=_blank] in an attempt to automate repairs while applying best practices from their solid production experience.
 
-=== Repair Challenges
+== Repair Challenges
 
 Anti-entropy repair is traditionally performed using the nodetool repair command. It can be performed in two ways, full or incremental, and configured to repair various token ranges: all, primary range, or sub-range. Add to this different validation compaction orchestration settings (sequential, parallel, and data center aware), the fact that anti-compaction may trigger in some cases, and you're down a rabbit hole of complexity. All this for an operation that is mandatory and should be simple to run.
 In the 1.x/2.x days of Cassandra (and probably after that), some operators simply gave up on repairing their clusters due to the difficulties involved in completing the operation successfully without impacting SLAs.
@@ -21,7 +21,7 @@ The main problems encountered during repairs were:
 * A repair that isn't resumable in case of failure
 * vnodes made the operation very long and challenging to perform
 
-==== Reaper performs safe repairs
+=== Reaper performs safe repairs
 
 Reaper was built to address those issues and make repairs as safe and reliable as possible. It splits the repair operations into evenly sized subranges and schedules them so that:
 
@@ -34,7 +34,7 @@ Reaper was built to address those issues and make repairs as safe and reliable a
 
 The tool also supports incremental repair, which should be safely usable starting with Cassandra 4.0. Since Cassandra 3.0, Reaper can create segments with several token ranges to reduce the overhead of vnodes on repairs. Such ranges will be repaired in a single job by Cassandra as segments will only contain ranges that are replicated on the same set of nodes.
 
-=== Reaper Features
+== Reaper Features
 
 Reaper ships with a http://cassandra-reaper.io/docs/api/[REST API,window=_blank], a command-line tool (spreaper) and a Web UI:
 
@@ -75,7 +75,7 @@ You can find more details on these changes in the https://thelastpickle.com/blog
 
 Note: the latest release is https://github.com/thelastpickle/cassandra-reaper/releases/tag/2.3.1[2.3.1,window=_blank].
 
-=== Eager to try Reaper?
+== Eager to try Reaper?
 
 Head over to the http://cassandra-reaper.io/[cassandra-reaper.io,window=_blank] website, which contains all information you'll need to get started, install Reaper and stop worrying about repairs!
 

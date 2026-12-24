@@ -32,7 +32,7 @@ The Cassandra community welcomed one new PMC member and five new committers in 2
 
 The Kubernetes SIG is discussing how to extend the group’s scope beyond the operator, as well as sharing an update on current operator merge efforts in the latest meeting. Watch https://www.youtube.com/watch?v=3X0Ulor3THU&feature=youtu.be[here,window=_blank].
 
-image::https://i.ytimg.com/vi/3X0Ulor3THU/sddefault.jpg[link="https://www.youtube.com/watch?v=3X0Ulor3THU&t=135s",window=_blank]
+https://www.youtube.com/watch?v=3X0Ulor3THU&t=135s[Watch the recording on YouTube]
 
 == User Space
 

@@ -10,7 +10,7 @@ image:blog/using-arithmetic-operators-in-cassandra-4.0-unsplash-bekky-bekks.jpg[
 
 Support for arithmetic operators was added to CQL in Cassandra 4.0 and this blog post describes the important things to know about CQL arithmetics operators, and how we addressed the non-trivial challenges around return types and types inference.
 
-=== Operations on Numbers
+== Operations on Numbers
 Cassandra supports five arithmetic operators on numbers:
 // adding a table and assuming symbols aren’t an issue. Fingers crossed.
 
@@ -35,7 +35,7 @@ FROM system_views.sstable_tasks
 WHERE kind = 'compaction'
 ALLOW FILTERING;
 ----
-=== The Important Role of Return Types
+== The Important Role of Return Types
 An important thing to take into account when using operators is the return type of the operation. In Cassandra the return type is based on the type of the operands and can be determined using the following table:
 
 .Return Type Based on Operand in Apache Cassandra
@@ -61,7 +61,7 @@ An important thing to take into account when using operators is the return type 
 |===
 Based on that table you can see that if the `percentage_of_completion` had been computed as `(progress / total) * 100` instead of as `(progress * 100) / total` the output will always have been a `bigint` equal to `0` or `1`. As `progress` and `total` are both `bigints` the output of the division would have been of type `bigint` and equal to 0 if `progress` was smaller than `total`.
 
-=== Type Inference
+== Type Inference
 Of course, literals also play a role in the selection of the return type. Cassandra will try to infer the type of the literals to determine how the operation must be performed.
 In an expression like `percentage_of_completion`, the only information that C* has to infer the type is its value.
 If the literal is an integer, C* will look at it and consider it as an `int`, a `bigint` or a `varint` if the type can hold this value. For example, in our computation, 100 will be considered as an `int` because the value can fit in a 32-bit signed integer.
@@ -91,7 +91,7 @@ Ambiguous '+' operation with args ? and 1: use type casts to disambiguate
 ----
 The problem here is that the binding parameter could have 3 different types (`tinyint`, `smallint` or `int`) and C* does not know which one the user intend to use.
 
-=== Hints and Casting to the Rescue
+== Hints and Casting to the Rescue
 To solve type inference problems related to binding parameters Cassandra has support for *type hints*. A type hint is a way to explicitly tell Cassandra what will be the type of the parameter.
 For example in our previous example if the binding parameter will be an `int`, the query can be modified as follow:
 [source,java]
@@ -115,7 +115,7 @@ or
 ---- 
 as the operation between a `decimal` and a `bigint` will result in a decimal.
 
-=== Operator Precedence
+== Operator Precedence
 `*`, `/` and `%` operators have a higher precedence level than `+` and `-` operator. By consequence, they will be evaluated before the other two. If two operators in an expression have the same precedence level, they will be evaluated left to right based on their positions in the expression.
 Parentheses can be used to modify the order in which the operations must be performed within an expression. Everything within parentheses will be evaluated first to yield a single value before that value can be used by any operator outside the parentheses.
 For example, it is possible to compute the percentage remaining before completion for the compactions as:
@@ -123,7 +123,7 @@ For example, it is possible to compute the percentage remaining before completio
 ---- 
 (total - progress) * 100 / total AS remaining_percentage
 ---- 
-=== Operations on Timestamps and Dates
+== Operations on Timestamps and Dates
 In version 4.0, CQL also supports the addition or subtraction of durations from `timestamps` and `dates`.
 If you are working with time-series data and use the following table to store your sensor data:
 [source,java]
@@ -156,5 +156,5 @@ You can express durations as `(quantity unit)+` like `12h30m` where the unit can
 * `us` or `µs` : microseconds (1000 nanoseconds)
 * `ns`: nanoseconds (1 nanosecond)
 
-=== What About Daylight Savings and Leap Seconds?
+== What About Daylight Savings and Leap Seconds?
 Internally the timestamp and date types store information in UTC time. As UTC does not change with a change of seasons arithmetic operations on timestamps and dates are safe and will always return the expected results. However, be aware that the Java libraries used internally by Cassandra, ignore leap seconds.

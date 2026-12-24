@@ -18,10 +18,7 @@ NOTES FOR CONTENT CREATORS
 ------
 [openblock,card-content, text-center]
 ------
-++++
-<script src="https://www.apachecon.com/event-images/snippet.js"></script>
-<a class="acevent" data-format="square" data-width="500"></a>
-++++
+https://www.apache.org/events/current-event.html[View upcoming ASF events]
 ------
 ----
 //end card

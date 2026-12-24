@@ -17,7 +17,7 @@ We are less than two months away from *Cassandra Summit*, the https://events.lin
 
 On *March 13-14*, 2023, the community and the thriving ecosystem around the popular massively scalable open source NoSQL distributed database, will gather in San Jose, California to share and plan the future of Cassandra.
 
-==== https://events.linuxfoundation.org/cassandra-summit/register/[Click here to register today before early-bird rates expire on January 28!]
+=== https://events.linuxfoundation.org/cassandra-summit/register/[Click here to register today before early-bird rates expire on January 28!]
 
 *Cassandra Summit* is an opportunity to connect with thousands of database practitioners, developers, engineers and influencers, and to take a deep dive into Apache Cassandra, discover how it powers global enterprises every day (and night). The event will feature a robust program of 60 sessions, covering a wide range of topics including developing applications with Cassandra, cloud-native deployments and strategies, what's coming for future Cassandra versions, and much more.
 

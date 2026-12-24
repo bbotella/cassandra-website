@@ -1,0 +1,26 @@
+<div class="guide-bar">
+  <div class="wrap">
+    <a href="{{relativize page.componentVersion.url}}">{{{icon 'book'}}} Documentation</a>
+    {{> nav-explore}}
+  </div>
+</div>
+<div class="wrap block manual">
+  {{> docs-nav}}
+  {{> toc}}
+  <article class="doc prose" id="docs-content">
+    <h1>{{#if page.title}}{{{page.title}}}{{else}}{{or page.description page.relativeSrcPath}}{{/if}}</h1>
+    {{> labels}}
+    {{{guide-images page.contents}}}
+    <nav class="pagination source-links" aria-label="Page navigation">
+      {{#if page.previous.url}}
+        <a href="{{relativize page.previous.url}}">{{{icon 'prev'}}} {{{page.previous.content}}}</a>
+      {{/if}}
+      {{#if page.next.url}}
+        <a href="{{relativize page.next.url}}">{{{page.next.content}}} {{{icon 'next'}}}</a>
+      {{/if}}
+      {{#if (and (not page.origin.private) page.editUrl)}}
+        <a href="{{page.editUrl}}">Edit this page {{{icon 'external'}}}</a>
+      {{/if}}
+    </nav>
+  </article>
+</div>

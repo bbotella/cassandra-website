@@ -15,7 +15,7 @@ Asking good questions will often get you a faster response and even better answe
 
 '''
 
-==== Before asking a question
+=== Before asking a question
 
 We encourage you to do a bit of research first. See if your question has already been answered in various channels:
 
@@ -28,13 +28,13 @@ Make sure you check the Cassandra logs, application logs and operating system lo
 
 If you still need help, here are some things to consider when posting your question.
 
-==== Use a meaningful title or subject line
+=== Use a meaningful title or subject line
 
 Good: “Cassandra failed to start after upgrading from 3.11.9 to 4.0.1”
 
 Bad: “HELP!!! Cassandra doesn’t start”
 
-==== Explain the problem you're trying to solve
+=== Explain the problem you're trying to solve
 
 Often users ask if it's good to change parameter X or if they should run command Y but this often isn't helpful. Instead, explain the issue you ran into and what outcome you're after so you'll be more likely to achieve it.
 
@@ -42,21 +42,21 @@ Provide background information. For example, a node went down because of a hardw
 
 If you've tried some workarounds based on what you've researched on the internet, include the details in your question. It shows that you have made an effort to look for answers on your own.
 
-==== List software versions
+=== List software versions
 
 In many cases, the answer depends on the version you're running. Include things like Cassandra version, Java version, driver/framework version (for example, or Java driver 4.11 or Spring Boot 3.3.1).
 
-==== Provide details of the error
+=== Provide details of the error
 
 Don't just post the error and expect an answer. We often need the full error message and the full stack trace. And in order to decipher the stack trace, make sure you provide the version as above.
 
-==== Provide configuration details
+=== Provide configuration details
 
 Note how you have configured cassandra.yaml (for example). It isn't necessary to post entire configuration files, just include the properties/items relevant to your question.
 
 Depending on your question, it might be relevant to describe your cluster's topology; number of nodes; whether the nodes are on-premise or in a public cloud; whether they are VMs, pods or bare-metal.
 
-==== Data or app issues
+=== Data or app issues
 
 For problematic queries, include the table schema and the full CQL query.
 
@@ -66,7 +66,7 @@ List the expected result/output versus the actual result/output you got.
 
 '''
 
-==== Are you ready?
+=== Are you ready?
 
 For questions about developing apps or need help operating Cassandra, post on the Stack network. Please do not cross-post the same question to other channels such as Slack or the mailing lists.
 

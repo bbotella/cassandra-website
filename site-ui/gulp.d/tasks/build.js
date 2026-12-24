@@ -96,9 +96,9 @@ module.exports = (src, dest, preview) => () => {
     vfs
       .src(['css/site.css', 'css/vendor/docsearch.css'], { ...opts, sourcemaps })
       .pipe(postcss((file) => ({ plugins: postcssPlugins, options: { file } }))),
-    vfs.src('font/*.{ttf,woff*(2)}', opts),
+    vfs.src('font/*.{txt,ttf,woff*(2)}', opts),
     vfs
-      .src('img/**/*.{gif,ico,jpg,png,svg}', opts)
+      .src('img/**/*.{gif,ico,jpg,png,svg,txt}', opts)
       .pipe(
         imagemin([
           imagemin.gifsicle(),

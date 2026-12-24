@@ -1,0 +1,13 @@
+{{#if (eq url '#master@_:ROOT:bugs.adoc')}}
+  <a href="{{{@root.siteRootPath}}}/_/community.html#reporting-bugs">{{{content}}}</a>
+{{else if (eq url '#master@_:ROOT:contactus.adoc')}}
+  <a href="{{{@root.siteRootPath}}}/_/community.html#discussions">{{{content}}}</a>
+{{else if (eq url '#operating/snitch.adoc')}}
+  {{#with (resolvePageURL 'cassandra:architecture/snitch.adoc')}}
+    <a href="{{relativize this}}"{{#if (eq this @root.page.url)}} aria-current="page"{{/if}}>{{{../content}}}</a>
+  {{else}}
+    <span class="nav-label">{{{content}}}</span>
+  {{/with}}
+{{else}}
+  <a href="{{#if (eq urlType 'internal')}}{{relativize url}}{{else}}{{url}}{{/if}}"{{#if (eq url @root.page.url)}} aria-current="page"{{/if}}>{{{content}}}</a>
+{{/if}}

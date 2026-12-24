@@ -35,26 +35,26 @@ The hardest part of submitting a talk is believing you have something to talk ab
 
 Here are some talks from previous ApacheCon events. Take a look and get inspired to tell your story. If you have been in the community for years or are brand new, we value every level of experience. 
 
-==== Making Cassandra Faster in Cloud-native architecture
+=== Making Cassandra Faster in Cloud-native architecture
 
 *Subrata Ashe*, Senior Software Engineer @ Salesforce
 
-video::dW2aC7ulUjQ[youtube,640,360]
+https://www.youtube.com/watch?v=dW2aC7ulUjQ[Watch the recording on YouTube]
 
-==== Cassandra Data Migration with Dual Write Proxy
+=== Cassandra Data Migration with Dual Write Proxy
 
 *German Eichberger*, Principal Software Engineer @ Microsoft
 
-video::fJIkV44p2Cs[youtube,640,360]
+https://www.youtube.com/watch?v=fJIkV44p2Cs[Watch the recording on YouTube]
 
-==== How Netflix Provisions Optimal Cloud Deployments of Cassandra
+=== How Netflix Provisions Optimal Cloud Deployments of Cassandra
 
 *Joey Lynch*, Senior Software Engineer @ Netflix
 
-video::2aBVKXi8LKk[youtube,640,360]
+https://www.youtube.com/watch?v=2aBVKXi8LKk[Watch the recording on YouTube]
 
-==== Cassandra powered workflows to automate at scale
+=== Cassandra powered workflows to automate at scale
 
 *Maciej Swiderski*, Creator @ Automatiko
 
-video::lGrHVPniHyk[youtube,640,360]
+https://www.youtube.com/watch?v=lGrHVPniHyk[Watch the recording on YouTube]

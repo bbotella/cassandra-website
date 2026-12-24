@@ -8,7 +8,7 @@
 
 As of September 1st, the Apache Cassandra community has shifted the focus of Cassandra 4.0 development from new feature work to testing, validation, and hardening, with the goal of releasing a stable 4.0 that every Cassandra user, from small deployments to large corporations, can deploy with confidence. There are several projects and methodologies that the community is undertaking to this end. One of these is the adoption of property-based testing, which was xref:blog/Testing-Apache-Cassandra-4.adoc[previously introduced here,window=_blank]. This post will take a look at a specific use of this approach and how it found a bug in a new feature meant to ensure data integrity between the client and Cassandra.
 
-==== Detecting Corruption is a Property
+== Detecting Corruption is a Property
 
 In this post, we demonstrate property-based testing in Cassandra through the integration of the https://github.com/ncredinburgh/QuickTheories[QuickTheories,window=_blank] library introduced as part of the work done for https://issues.apache.org/jira/browse/CASSANDRA-13304[CASSANDRA-13304,window=_blank].
 
@@ -107,6 +107,6 @@ Seed was 179207634899674
 
 The output shows more than a single failing example. This is because QuickTheories, like most property-based testing libraries, comes with a shrinker, which performs the task of taking a failure and minimizing its inputs. This aids in debugging because there are multiple failing examples to look at often removing noise in the process. Additionally, a seed value is provided so the same series of tests and failures can be generated again — another useful feature when debugging. In this case, the library generated an example that contains a single byte of input, which will corrupt the fourth byte in the output stream by setting it to zero, using no compression, and using Adler32 for checksumming. It can be seen from the other failing examples that using CRC32 also fails. This is due to improper calculation of the checksum, regardless of the algorithm. In particular, the checksum was only calculated over the least significant byte of each length rather than all eight bytes. By corrupting the fourth byte of the output stream (the first length’s second-most significant byte not covered by the calculation), an invalid length is read and later used.
 
-==== Where to Find More
+== Where to Find More
 
 Property-based testing is a broad topic, much of which is not covered by this post. In addition to Cassandra, it has been used successfully in several places including https://arxiv.org/pdf/1703.06574.pdf[car operating systems,window=_blank] and https://youtu.be/hXnS_Xjwk2Y?t=1023[suppliers’ products,window=_blank], https://dl.acm.org/citation.cfm?id=2034662[GNOME Glib,window=_blank], https://github.com/WesleyAC/raft/tree/master/src[distributed consensus,window=_blank], and other https://www.youtube.com/watch?v=x9mW54GJpG0[distributed databases,window=_blank]. It can also be combined with other approaches such as fault-injection and memory leak detection. Stateful models can also be built to generate a series of commands instead of running each example on one generated set of inputs. Our goal is to evangelize this approach within the Cassandra developer community and encourage more testing of this kind as part of our work to deliver the most stable major release of Cassandra yet.

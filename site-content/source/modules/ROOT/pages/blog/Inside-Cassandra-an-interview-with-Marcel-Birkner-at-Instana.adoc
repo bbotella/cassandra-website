@@ -51,4 +51,4 @@ The most important benefit of ‘dog-fooding,’ or using your own product the w
 
 “If we have problems as an SRE team, and we don't have the insights, we just tell our engineering team,” says Marcel. “Then they just enhance the product, either by new data routes or by new data that they're collecting from the different technologies we monitor. And that makes our lives a lot easier.”
 
-Head here for more information on https://cassandra.apache.org/doc/latest/cassandra/operating/metrics.html[monitoring and metrics within Apache Cassandra], and for a list of third-party projects, tools, and products, head to the project’s https://cassandra.apache.org/_/ecosystem.html[Ecosystem page].
+Head here for more information on https://cassandra.apache.org/doc/latest/cassandra/managing/operating/metrics.html[monitoring and metrics within Apache Cassandra], and for a list of third-party projects, tools, and products, head to the project’s https://cassandra.apache.org/_/ecosystem.html[Ecosystem page].

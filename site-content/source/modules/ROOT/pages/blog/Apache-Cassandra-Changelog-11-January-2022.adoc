@@ -17,9 +17,9 @@ Available since 7th September, the latest release of Apache Cassandra is  https:
 
 Note: As the docs are not yet updated, the bintray location for Debian users is replaced with the https://apache.jfrog.io/artifactory/cassandra/[ASF's JFrog Artifactory location^].
 
-See the https://cassandra.apache.org/download/[download section^] for the latest stable and older supported versions of source and binary distributions.
+See the xref:download.adoc[download section] for the latest stable and older supported versions of source and binary distributions.
 
-To stay up-to-date, we recommend joining the Cassandra  https://cassandra.apache.org/community/[mailing list^].
+To stay up-to-date, we recommend joining the Cassandra  xref:community.adoc[mailing list].
 
 == Community Notes
 

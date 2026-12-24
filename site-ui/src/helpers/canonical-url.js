@@ -5,7 +5,7 @@ const VERSIONED_ROOT_RELATIVE_URL_RX = /^(\/[^/]+)\/[^/]+(?=\/)/
 module.exports = ({ data: { root } }) => {
   const { contentCatalog, env, page, site } = root
   const siteUrl = site.url
-  if (!siteUrl || siteUrl.charAt() === '/') return
+  if (!page.url || !siteUrl || siteUrl.charAt() === '/') return
   let { url, version, missing } = page.versions ? (page.latest || { url: page.url }) : page
   const latestVersion = version
   if (missing) {

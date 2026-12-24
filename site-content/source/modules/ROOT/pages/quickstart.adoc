@@ -1,23 +1,14 @@
-= Get Started with Apache Cassandra
+= Get started with Apache Cassandra
 :page-layout: basic
-:page-role: tiles
+:page-role: quickstart
+:page-intro: Start a local node with Docker, create a table and run your first queries with cqlsh.
 :!sectids:
-
-
-
-
-
-[openblock,inner inner--narrow]
-----
-
-[discrete]
-== Interested in getting started with Cassandra? Follow these instructions.
 
 [example]
 ====
 
-[discrete]
-=== STEP 1: GET CASSANDRA USING DOCKER
+[discrete#step-1]
+== Get Cassandra using Docker
 
 You’ll need to have Docker Desktop for Mac, Docker Desktop for Windows, or similar software installed on your computer.
 
@@ -32,8 +23,8 @@ docker pull cassandra:latest
 [example]
 ====
 
-[discrete]
-=== STEP 2: START CASSANDRA
+[discrete#step-2]
+== Start Cassandra
 
 A Docker network allows us to access the container's ports without exposing them on the host.
 
@@ -49,8 +40,8 @@ docker run --rm -d --name cassandra --hostname cassandra --network cassandra cas
 [example]
 ====
 
-[discrete]
-=== STEP 3: CREATE FILES
+[discrete#step-3]
+== Create files
 
 The Cassandra Query Language (CQL) is very similar to SQL but suited for the JOINless structure of Cassandra.
 
@@ -82,8 +73,8 @@ VALUES ('1234', 5, toTimeStamp(now()));
 [example]
 ====
 
-[discrete]
-=== STEP 4: LOAD DATA WITH CQLSH
+[discrete#step-4]
+== Load data with cqlsh
 
 The CQL shell, or cqlsh, is one tool to use in interacting with the database. We'll use it to load some data into the database using the script you just saved.
 
@@ -100,8 +91,8 @@ Note: The cassandra server itself (the first docker run command you ran) takes a
 [example]
 ====
 
-[discrete]
-=== STEP 5: INTERACTIVE CQLSH
+[discrete#step-5]
+== Interactive cqlsh
 
 Much like an SQL shell, you can also of course use CQLSH to run CQL commands interactively.
 
@@ -125,8 +116,8 @@ cqlsh>
 [example]
 ====
 
-[discrete]
-=== STEP 6: READ SOME DATA
+[discrete#step-6]
+== Read some data
 
 [source]
 --
@@ -137,8 +128,8 @@ cqlsh>
 
 [example]
 ====
-[discrete]
-=== STEP 7: WRITE SOME MORE DATA
+[discrete#step-7]
+== Write some more data
 
 [source]
 --
@@ -150,8 +141,8 @@ cqlsh>
 [example]
 ====
 
-[discrete]
-=== STEP 8: CLEAN UP
+[discrete#step-8]
+== Clean up
 
 [source]
 --
@@ -170,8 +161,3 @@ To learn more, we suggest the following next steps:
 
 ====
 // end example blogk
-----
-
-
-
-

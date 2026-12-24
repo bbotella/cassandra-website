@@ -1,0 +1,43 @@
+<section class="cql-intro">
+  <div class="wrap">
+    {{> preview-link}}
+    <h1>Apache Cassandra<sup>®</sup></h1>
+    <p>Build highly available applications with Apache Cassandra® software, an open source NoSQL database that scales across datacenters.</p>
+    {{> home-actions}}
+    <div class="console">
+      <div class="console-head">
+        <span class="console-label">{{{icon 'code'}}} CQL</span>
+        <div class="choices" hidden>
+          <button aria-controls="create-table" aria-pressed="false">Create table</button>
+          <button aria-controls="write" aria-pressed="false">Write</button>
+          <button aria-controls="read" aria-pressed="true">Read</button>
+        </div>
+      </div>
+      {{!-- Short examples use the schema and sample data from Quickstart step 3. --}}
+      <section id="create-table" class="sample" aria-label="Create table">
+        <pre><code><b>CREATE TABLE IF NOT EXISTS</b> store.shopping_cart (
+  userid <i>text</i> <b>PRIMARY KEY</b>,
+  item_count <i>int</i>,
+  last_update_timestamp <i>timestamp</i>
+);</code></pre>
+        {{> sample-caption text="Run after creating the store keyspace in step 3."}}
+      </section>
+      <section id="write" class="sample" aria-label="Write">
+        <pre><code><b>INSERT INTO</b> store.shopping_cart
+  (userid, item_count, last_update_timestamp)
+<b>VALUES</b> (<i>'9876'</i>, <i>2</i>, toTimestamp(now()));</code></pre>
+        {{> sample-caption text="Insert a shopping cart with two items."}}
+      </section>
+      <section id="read" class="sample" aria-label="Read">
+        <pre><code><b>SELECT</b> userid, item_count
+<b>FROM</b> store.shopping_cart
+<b>WHERE</b> userid = <i>'9876'</i>;</code></pre>
+        <div class="output">
+          <span>Sample result</span>
+          <samp>userid <i>'9876'</i> <span>·</span> item_count <i>2</i></samp>
+        </div>
+        {{> sample-caption text="Look up a cart by its partition key."}}
+      </section>
+    </div>
+  </div>
+</section>

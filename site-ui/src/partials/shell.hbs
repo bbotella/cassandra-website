@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  {{> head-first}}
+  <title>{{#unless page.home}}{{#if page.title}}{{{detag page.title}}}{{else}}{{or page.description page.relativeSrcPath}}{{/if}} | {{/unless}}Apache Cassandra®{{#if page.home}} | Open source distributed NoSQL database{{/if}}</title>
+  {{#with (canonical-url)}}
+  <link rel="canonical" href="{{this}}">
+  <meta property="og:url" content="{{this}}">
+  {{/with}}
+  {{> head-last}}
+</head>
+<body class="{{page.layout}}{{#if (and page.attributes.role (ne page.attributes.role page.layout))}} {{page.attributes.role}}{{/if}}">
+  <a class="skip" href="#main">Skip to content</a>
+  {{> header}}
+  <main id="main" tabindex="-1">
+    {{> @partial-block}}
+  </main>
+  {{> footer}}
+</body>
+</html>

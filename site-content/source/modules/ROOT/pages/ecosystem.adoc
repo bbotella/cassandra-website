@@ -2,6 +2,7 @@
 :page-layout: basic
 :page-role: tiles
 :!sectids:
+:leveloffset: -1
 
 
 Our ecosystem includes a range of third-party Cassandra projects, tools, products, and services that may be useful to end users. These are not supported by the community. If you have one to add, please do so by https://github.com/apache/cassandra-website/blob/trunk/README.md[submitting a pull request,window=blank].
@@ -368,8 +369,3 @@ https://www.instaclustr.com/instaclustr-labs/training/[Instaclustr Training,wind
 --------
 ------
 // end accordion
-
-
-
-
-

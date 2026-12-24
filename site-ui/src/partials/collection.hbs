@@ -1,0 +1,20 @@
+{{#> shell}}
+  <article class="doc">
+    {{> page-heading}}
+    <div class="wrap reading collection" id="{{section}}-main">
+      <div class="prose">
+        <div class="inner">
+          {{> @partial-block}}
+          <div class="filter" hidden>
+            <label>{{{icon 'search'}}}<input id="search-field" aria-controls="all-tiles" type="search" aria-label="Filter {{detag page.title}}" placeholder="Filter by keyword"></label>
+            <span role="status"></span>
+          </div>
+          <h2 class="sr-only">Browse {{detag page.title}}</h2>
+          <div id="all-tiles" class="list{{#if (eq page.layout 'events')}} grid-list-wide{{/if}}">
+            {{{page.contents}}}
+          </div>
+        </div>
+      </div>
+    </div>
+  </article>
+{{/shell}}

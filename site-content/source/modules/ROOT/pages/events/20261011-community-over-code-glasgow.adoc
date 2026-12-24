@@ -7,6 +7,7 @@
 :keywords: community over code glasgow conference track
 :jira: https://issues.apache.org/jira/browse
 :cep: https://cwiki.apache.org/confluence/display/CASSANDRA
+:leveloffset: -1
 
 image::events/20261011-coc-glasgow-1024x512.png[Apache Cassandra at Community Over Code 2026, Glasgow, 11-13 October]
 

@@ -17,7 +17,7 @@ Unfortunately, this support was not universally applied. The CQL shell (CQLSH), 
 
 In Cassandra 4.1, we added support for authentication plugins in https://issues.apache.org/jira/browse/CASSANDRA-16456[CASSANDRA-16456^], letting you use any Python authentication mechanism with the CQL shell.
 
-=== How It Works
+== How It Works
 
 Each plugin is a library installed in the Python module path. Usually, the easiest way to install it is by using pip.  For example, to install the sigv4 version:
 
@@ -60,7 +60,7 @@ module = mycassandra.auth.foo
 classname = BarAuthProvider
 ```
 
-=== Adding Parameters
+== Adding Parameters
 
 To specify non-secret properties, we can simply add the names in the same section. So if `BarAuthProvider` has a constructor that is passed a parameter called `property1`, we could specify it by adding `property1` directly in cqlshrc:
 
@@ -71,7 +71,7 @@ classname = BarAuthProvider
 property1 = value
 ```
 
-=== Secret Parameters
+== Secret Parameters
 
 Authentication often involves using secret properties. To make sure these don't fall into the wrong hands, CQLSH uses a file called *credentials* (`~/.cassandra/credentials`).
 
@@ -85,7 +85,7 @@ Let's suppose that `BarAuthProvider` uses `secret_property2` in its constructor.
 secret_property2 = secret1
 ```
 
-=== Working Example
+== Working Example
 For a simple working example, let’s use the plugin mechanism with *PlainTextAuthProvider*, a provider https://github.com/datastax/python-driver/blob/3.25.0/cassandra/auth.py#L117[already included with CQLSH^]. Suppose my `username` was `user1`, and my `password` was `pass1`. I could configure CQLSH to use this by creating a CQLSHRC file with:
 
 ```
