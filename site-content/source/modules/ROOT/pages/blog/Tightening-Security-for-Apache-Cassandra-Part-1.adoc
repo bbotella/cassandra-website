@@ -42,4 +42,4 @@ Apart from some https://www.internetsociety.org/deploy360/tls/basics/[higher lev
 
 == Want to learn more about Apache Cassandra’s security features?
 
-Head to our https://cassandra.apache.org/doc/trunk/cassandra/operating/security.html[Security documentation] section for more details.
+Head to our https://cassandra.apache.org/doc/latest/cassandra/managing/operating/security.html[Security documentation] section for more details.

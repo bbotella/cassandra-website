@@ -30,7 +30,7 @@ This section briefly summarizes the Cassandra write path to establish the role C
 
 When Cassandra accepts new write requests, it saves new mutations to an in-memory write-back cache called a memtable and appends them to the CommitLog. The former allows serving reads without accessing the disk, while the latter guarantees durability. If Cassandra crashes before flushing the memtable, it will restore acknowledged writes by replaying the CommitLog.
 
-Once the database flushes a memtable to disk as an https://cassandra.apache.org/doc/latest/cassandra/architecture/storage_engine.html#sstables[SSTable], which is an immutable file for persisting data, it can eliminate the corresponding log entries. We are going to learn how this happens in the next section.
+Once the database flushes a memtable to disk as an https://cassandra.apache.org/doc/latest/cassandra/architecture/storage-engine.html#sstables[SSTable], which is an immutable file for persisting data, it can eliminate the corresponding log entries. We are going to learn how this happens in the next section.
 
 == CommitLog Lifecycle Explained
 
@@ -118,7 +118,7 @@ image::blog/Encrypted-Segment-layout.png[Encrypted Segment layout]
 
 == Segment Recycling
 
-At this point, we need to clarify the meaning of the term ‘segment recycling,’ which occurs in the Cassandra https://cassandra.apache.org/doc/latest/cassandra/architecture/storage_engine.html[documentation^] and the codebase. Segment recycling was introduced in Cassandra 1.1.0 and removed in 2.2.0.
+At this point, we need to clarify the meaning of the term ‘segment recycling,’ which occurs in the Cassandra https://cassandra.apache.org/doc/latest/cassandra/architecture/storage-engine.html[documentation^] and the codebase. Segment recycling was introduced in Cassandra 1.1.0 and removed in 2.2.0.
 
 Back in version 1.1.0 (https://issues.apache.org/jira/browse/CASSANDRA-3411[CASSANDRA-3411^]), Cassandra pre-allocated empty 128MiB files as Commit Log segments. The idea behind pre-allocation was to avoid changing the metadata on append. Accordingly, recycling old segments amortized pre-allocation overhead for subsequent segments. Instead of deleting clean segments, Cassandra wrote an `end-of-segment` marker at the file's beginning. New writes overwrote the marker. Restoring from an empty recycled segment was a no-op because a segment reader ignored any content that followed the marker.
 
@@ -126,7 +126,7 @@ Segment recycling was removed in Cassandra 2.2.0 (https://issues.apache.org/jira
 
 == Change-Data-Capture (CDC)
 
-This section describes Change-Data-Capture in the context of the CommitLog and refers to the state of CDC as of C* 4.0 (https://issues.apache.org/jira/browse/CASSANDRA-12148[CASSANDRA-12148^]). For a complete CDC guide, please refer to the https://cassandra.apache.org/doc/latest/operating/cdc.html[documentation^]. https://en.wikipedia.org/wiki/Change_data_capture[Change-Data-Capture^] allows external consumers to consume new writes that happen on the cluster. CDC is configured per-table by setting `WITH cdc=true` in the `CREATE TABLE` or `ALTER TABLE` statements. 
+This section describes Change-Data-Capture in the context of the CommitLog and refers to the state of CDC as of C* 4.0 (https://issues.apache.org/jira/browse/CASSANDRA-12148[CASSANDRA-12148^]). For a complete CDC guide, please refer to the https://cassandra.apache.org/doc/latest/cassandra/managing/operating/cdc.html[documentation^]. https://en.wikipedia.org/wiki/Change_data_capture[Change-Data-Capture^] allows external consumers to consume new writes that happen on the cluster. CDC is configured per-table by setting `WITH cdc=true` in the `CREATE TABLE` or `ALTER TABLE` statements.
 
 CDC in Cassandra exposes synced parts of CommitLog segments to external consumers. On sync, CDC creates a hard link in `cdc_raw_directory` and a `<segment_file>_cdc.idx` file. This index file holds the offset for the final byte of the last sync block in the corresponding segment. Consumers should read the segment only until the specified offset as it indicates the point where the segment was safely persisted on disk.
 
@@ -134,7 +134,7 @@ Once the segment is discarded, the index file contains the word `COMPLETED.` It 
 
 The CommitLog is one of the key components of Apache Cassandra as it offers one of the most important database guarantees: durability. In this article, we covered the CommitLog from multiple perspectives. First, we presented its role in the write path and its interactions with other database components. Then, we discussed the specifics of the sync mechanism as well as relevant configuration. After that, we looked into different segment types and their on-disk representation, as well as the idea of segment recycling. Finally, we briefly covered CDC as a feature enabled by CommitLog.
 
-If you would like to learn more about the CommitLog, you can follow the JIRA issues linked in this article and ask questions on the xref:community.adoc[Mailing List^] and https://the-asf.slack.com/[ASF Slack^] in the #cassandra Slack channel.
+If you would like to learn more about the CommitLog, you can follow the JIRA issues linked in this article and ask questions on the xref:community.adoc[Mailing List] and https://the-asf.slack.com/[ASF Slack^] in the #cassandra Slack channel.
 
 
 Thanks to Frank Rosner, Branimir Lambov, and Chris Thornett for their discussions and corrections.

@@ -36,7 +36,7 @@ Cassandra 5.0 introduces new dynamic data masking (DDM) capabilities which allow
 
 == And Much More...
 
-https://cassandra.apache.org/doc/trunk/cassandra/new/index.html[Explore other exciting features^] like JDK 17 support, more guardrails, extended TTL, new vector data types, tools for large partition identification, support for Microsoft Azure, a CIDR authorizer, pluggable crypto providers, and a virtual table for system logs, among others. 
+https://cassandra.apache.org/doc/5.0/cassandra/new/index.html[Explore other exciting features^] like JDK 17 support, more guardrails, extended TTL, new vector data types, tools for large partition identification, support for Microsoft Azure, a CIDR authorizer, pluggable crypto providers, and a virtual table for system logs, among others.
 
 Don't miss out on these game-changing enhancements! Upgrade to Apache Cassandra 5.0 today and experience the future of data management. Ready to get started? Download Apache Cassandra 5.0 now and embrace the future of data.
 

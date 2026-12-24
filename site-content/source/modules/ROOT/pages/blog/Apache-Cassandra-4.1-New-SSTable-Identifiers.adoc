@@ -15,7 +15,7 @@ Apache Cassandra, like many other databases, stores data in files. These files a
 
 == SSTables
 
-SSTables are files where Cassandra stores data from tables. In a typical operation, an SSTable is created either as a result of flushing a http://distributeddatastore.blogspot.com/2020/03/cassandra-memtable.html[memtable to disk^] or a link:/doc/latest/cassandra/operating/compaction/index.html[compaction process]. Each SSTable contains data from a single table, but for a single table, there are usually many SSTables.
+SSTables are files where Cassandra stores data from tables. In a typical operation, an SSTable is created either as a result of flushing a http://distributeddatastore.blogspot.com/2020/03/cassandra-memtable.html[memtable to disk^] or a link:/doc/latest/cassandra/managing/operating/compaction/index.html[compaction process]. Each SSTable contains data from a single table, but for a single table, there are usually many SSTables.
 A single SSTable is made of multiple files, called components. These components are generally specific to the SSTable format. BigTable is the only format supported right now, and they are the only type of component you will see being created by Apache Cassandra (at least at the time of writing). For example, a single SSTable can be a set of such files:
 
 ```
@@ -29,7 +29,7 @@ A single SSTable is made of multiple files, called components. These components 
     nb-1-big-TOC.txt
 ```
 
-You can read more about the particular SSTable components of the BigTable format in the link:/doc/latest/cassandra/architecture/storage_engine.html#sstables[documentation^].
+You can read more about the particular SSTable components of the BigTable format in the link:/doc/latest/cassandra/architecture/storage-engine.html#sstables[documentation^].
 
 == Directory Layout and File Names
 

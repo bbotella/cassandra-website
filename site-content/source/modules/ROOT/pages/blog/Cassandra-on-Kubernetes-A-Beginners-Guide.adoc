@@ -32,7 +32,7 @@ Running Cassandra on Kubernetes can be difficult. Kubernetes has only a limited 
 
 To reduce those complexities, the Apache Cassandra community built https://github.com/datastax/cass-operator[Cass Operator,window=_blank], which is installed via Helm (see below). Operators take the process of describing many of the lower-level Kubernetes components and instead provide a more straightforward, logical interface for describing an application. They provide a translation layer between what Kubernetes needs to maintain services and the actual implementation by the database.
 
-There are multiple Kubernetes operators to try and solve the same problem, including those from https://www.instaclustr.com/products/cassandra-kubernetes-operator/[Instaclustr,window=_blank] and https://github.com/sky-uk/cassandra-operator[Sky UK,window=_blank], but the Cassandra community has coalesced around Cass Operator and is https://cassandra.apache.org/blog/Cassandra-and-Kubernetes-SIG-Update-2.html[merging features from other operators, such as CassKop], which Orange developed.
+There are multiple Kubernetes operators to try and solve the same problem, including those from https://www.instaclustr.com/products/cassandra-kubernetes-operator/[Instaclustr,window=_blank] and https://github.com/sky-uk/cassandra-operator[Sky UK,window=_blank], but the Cassandra community has coalesced around Cass Operator and is xref:blog/Cassandra-and-Kubernetes-SIG-Update-2.adoc[merging features from other operators, such as CassKop], which Orange developed.
 
 As with any Kubernetes operator, the goal is to create a robot that makes it easier to set up, maintain, and scale complex configurations of containers in Kubernetes.
 
